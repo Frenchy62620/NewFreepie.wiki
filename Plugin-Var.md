@@ -10,14 +10,9 @@
         bool getReleased(bool value)
         List<bool> getStates(bool value, int state /* 1 down 2 Pressed, 4 Released */, string indexer)
 
-        // *************** sglClicked **************************************************************
-        bool sglClicked(bool value)
-        bool sglClickedBip(bool value, int frequency, int duration)
-
-        // *************** dblClicked **************************************************************        
-        bool dblClickedBip(bool value, int frequency, int duration)
-        bool dblClicked(bool value)
+        // *************** single or double Clicked **************************************************        
         bool getClicked(bool value, bool doubleclick)
+        bool getClickedBip(bool value, bool doubleclick, int frequency, int duration)
 
         // *************** heldDown **************************************************************
         bool heldDown(bool value, int lapse)
