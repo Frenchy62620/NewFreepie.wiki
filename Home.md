@@ -1,1 +1,1 @@
-Welcome to the NewFreepie wiki!
+**Plugin Joystick**
