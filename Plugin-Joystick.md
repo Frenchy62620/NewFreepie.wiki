@@ -1,20 +1,9 @@
         // ****************** button getDown ****************************************
-        public bool getDown(int button, bool value = true)
-        {
-            return value && device.IsDown(button);
-        }
-        public List<bool> getDown(IList<int> buttons, bool value = true)
-        {
-            List<bool> b = new List<bool>();
-            foreach (var button in buttons)
-                b.Add(value && device.IsDown(button));
-            
-            return b;
-        }
- 
+       bool getDown(int button, bool value = true)
+       List<bool> getDown(IList<int> buttons, bool value = true)
+
         // ****************** button getPressed *************************************
         bool getPressed(int button, bool value = true)
-
         bool getPressedBip(int button, int frequency, int duration = 300) 
 
         // ****************** button getReleased ************************************
@@ -47,11 +36,12 @@
         // joypov is pressed/released to/from this direction?
         bool getPovPressed(int numpov, int direction)
         bool getPovReleased(int numpov, int direction)
-       
+ 
+        // set the value min/max of Axis      
         void setRange(int minvalue, int maxvalue, int idAxis = -1)
-
         void setRange(int minvalue, int maxvalue, IList<int> idAxis)
 
+        // get the value of specific Axis
         int x
         int y
         int z
