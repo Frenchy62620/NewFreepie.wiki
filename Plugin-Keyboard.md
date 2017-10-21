@@ -130,6 +130,17 @@ T = int or Key for plugin Keyboard
 		for k in range(0, len(list4)):
 			lastmsg = lastmsg + keyboard.getNamekey(int(list4[k])) + (", " if k <> len(list4) - 1 else " ]")		
 
+
+	if keyboard.getPressed(Key.B):
+		keyboard.setKey(Key.X, True)
+		lastmsg = "status of X is " + str(keyboard.getDown(Key.X))
+		
+	if keyboard.getHeldDown(Key.X, 1500):
+		keyboard.setKey(Key.X, False)
+		lastmsg = "status of X is " + str(keyboard.getDown(Key.X))
+		
+
+
 	# display the message
 	if lastmsg <> "":
 		diagnostics.watch(lastmsg)
