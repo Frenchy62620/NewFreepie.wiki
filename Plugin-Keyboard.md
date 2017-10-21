@@ -34,8 +34,6 @@ T = int or Key for plugin Keyboard
         //direction to keys
         List<Key> getKeyFromPov(int direction, params IList<Key>[] keys)
 
-        //direction to keys
-        List<Key> setKeyDown(IList<bool> values, params IList<Key>[] keys)
 
         void setKey(IList<Key> keys, bool down, bool reverse = false)
 
