@@ -32,7 +32,7 @@ T = int or Key for plugin Keyboard
         void setKey(Key key, bool down)                        "set down the key if down is True else set up the key
 
         //direction to keys
-        List<Key> setKeyDown(int direction, params IList<Key>[] keys)
+        List<Key> getKeyFromPov(int direction, params IList<Key>[] keys)
 
         //direction to keys
         List<Key> setKeyDown(IList<bool> values, params IList<Key>[] keys)
