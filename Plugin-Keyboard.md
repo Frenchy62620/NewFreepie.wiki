@@ -3,10 +3,10 @@ T = int or Key for plugin Keyboard
 
 ***
         //----------------------- special key -----------------------------------------------------------
-        bool xShift               "True if LeftShift and RightShift are down
-        bool xControl             "True if LeftControl and RightControl are down
-        bool xAlt                 "True if LeftAlt and RightAlt are down
-        bool xWin                 "True if LeftWin and RightWin are down
+        bool xShift               "True if LeftShift or RightShift are down
+        bool xControl             "True if LeftControl or RightControl are down
+        bool xAlt                 "True if LeftAlt or RightAlt are down
+        bool xWin                 "True if LeftWin or RightWin are down
 
         // -----------------------  key single or double clicked -----------------------------------------
         bool getClicked(T key, bool dblclick = false)    "if dblclick is True, test double clicked else single clicked
