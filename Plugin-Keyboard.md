@@ -10,7 +10,7 @@ T = int or Key for plugin Keyboard
         //------------------------------------------------------------------------------------------------
         Key intTOkey(int key)
 
-        // ****************** key single or double clicked ************************************
+**        // -----------------------  key single or double clicked -----------------------------------------**
         bool getClicked(T key, bool dblclick = false)    "if dblclick is True, test double clicked else single clicked
 
         // ****************** button Helddown ************************************
