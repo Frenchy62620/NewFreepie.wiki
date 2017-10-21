@@ -121,10 +121,10 @@ T = int or Key for plugin Keyboard
 	if direction <> -1:
 		list1 = keyboard.getKeyFromPov(direction, [ Key.U, Key.R, Key.D, Key.L ])
 		list2 = keyboard.getKeyFromPov(direction, [Key.LCtrl, Key.U], [Key.LCtrl, Key.R], [Key.LCtrl, Key.D], [Key.LCtrl, Key.L])
-		lastmsg = "dir = " + str(direction) + " ->  list1: [ "
+		lastmsg = "dir = " + str(direction) + " ->  list1 = [ "
 		for k in range(0, len(list1)):
 			lastmsg = lastmsg + keyboard.getNamekey(int(list1[k])) + (", " if k <> len(list1) - 1 else " ]  ")
-		lastmsg = lastmsg + "list2: [ "
+		lastmsg = lastmsg + "list2 = [ "
 		for k in range(0, len(list2)):
 			lastmsg = lastmsg + keyboard.getNamekey(int(list2[k])) + (", " if k <> len(list2) - 1 else " ]")		
 
