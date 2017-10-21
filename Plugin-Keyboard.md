@@ -41,7 +41,9 @@ T = int or Key for plugin Keyboard
 
         // One Key to press
         void setPressed(T key)
-        void setPressed(IList<T> keys, bool state = true)
+
+        // One Key to press just one time when state = True
+        void setPressed(IList<T> keys, bool state)
         void setPressed(T key, bool state)
 
 
