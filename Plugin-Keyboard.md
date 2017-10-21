@@ -103,6 +103,7 @@ T = int or Key for plugin Keyboard
 	if keyboard.getHeldDown(Key.K, 1000):
 		lastmsg = "K is Helddown at least 1000 ms"
 
+	# Get key(s) from direction of Pov (-1, 0 to 3)
 	up = keyboard.getDown(Key.UpArrow)
 	right = keyboard.getDown(Key.RightArrow)
 	down = keyboard.getDown(Key.DownArrow)
@@ -128,6 +129,7 @@ T = int or Key for plugin Keyboard
 		for k in range(0, len(list2)):
 			lastmsg = lastmsg + keyboard.getNamekey(int(list2[k])) + (", " if k <> len(list2) - 1 else " ]")		
 
+	# display the message
 	if lastmsg <> "":
 		diagnostics.watch(lastmsg)
 
