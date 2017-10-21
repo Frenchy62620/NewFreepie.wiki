@@ -1,3 +1,7 @@
+Some Explanations
+T = int or Key for plugin Keyboard
+
+***
         //----------------------- special key -----------------------------------------------------------
         bool xShift
         bool xControl
