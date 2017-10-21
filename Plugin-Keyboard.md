@@ -2,18 +2,16 @@
 T = int or Key for plugin Keyboard
 
 ***
-        **//----------------------- special key -----------------------------------------------------------**
+        //----------------------- special key -----------------------------------------------------------
         bool xShift               "True if LeftShift and RightShift are down
         bool xControl             "True if LeftControl and RightControl are down
         bool xAlt                 "True if LeftAlt and RightAlt are down
         bool xWin                 "True if LeftWin and RightWin are down
-        //------------------------------------------------------------------------------------------------
-        Key intTOkey(int key)
 
-**        // -----------------------  key single or double clicked -----------------------------------------**
+        // -----------------------  key single or double clicked -----------------------------------------
         bool getClicked(T key, bool dblclick = false)    "if dblclick is True, test double clicked else single clicked
 
-        // ****************** button Helddown ************************************
+        // -----------------------  key Helddown -----------------------------------------
         bool getHeldDown(T key, int duration)  "test if key is helDown at least time duration (in ms)
 
         string getNamekey(int i)
@@ -39,8 +37,6 @@ T = int or Key for plugin Keyboard
         //direction to keys
         List<Key> setKeyDown(IList<bool> values, params IList<Key>[] keys)
 
-
-
         void setKey(IList<Key> keys, bool down, bool reverse = false)
 
         // One Key to press
@@ -53,6 +49,7 @@ T = int or Key for plugin Keyboard
         void setPressed(int[] directionXY, params IList<Key>[] keys)
         void setPressedBip(IList<Key> keys, int frequency, int duration = 300)
 
-        bool isScrollLedOn()
-
+        // -----------------------  special fucntions -----------------------------------------
+        bool isScrollLedOn()        "True if led Scroll is light on
+        Key intTOkey(int key)       "return the Key from code integer see list in appendix
         string getBuffer()
