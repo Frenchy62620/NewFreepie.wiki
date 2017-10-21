@@ -105,12 +105,14 @@ T = int or Key for plugin Keyboard
 	right = keyboard.getDown(Key.RightArrow)
 	down = keyboard.getDown(Key.DownArrow)
 	left = keyboard.getDown(Key.LeftArrow)
+	# function unused??
+	"""
 	if up or right or left or down:
-		last = keyboard.setKeyDown([up, right, down, left], [ Key.U, Key.R, Key.D, Key.L ])
+		last = keyboard.setKeyDown([up, right, down, left], [ Key.aW, Key.R, Key.D, Key.L ])
 		lastmsg = "["
 		for k in range(0, len(last)):
 			lastmsg = lastmsg + keyboard.getNamekey(int(last[k])) + (", " if k <> len(last) - 1 else "]")
-
+	"""
 
 	if lastmsg <> "":
 		diagnostics.watch(lastmsg)
