@@ -13,7 +13,7 @@ T = int or Key for plugin Keyboard
 
         // -----------------------  key Helddown -----------------------------------------
         bool getHeldDown(T key, int duration)  "test if key is helDown at least time duration (in ms)
-
+        int getHeldDown(T key, int[] duration) "give the number of interval duration (see example)
         string getNamekey(int i)
 
         bool getDown(T key)                                    "test if key is down
@@ -100,6 +100,13 @@ T = int or Key for plugin Keyboard
 	# Test if K is down at least 1 seconde
 	if keyboard.getHeldDown(Key.K, 1000):
 		lastmsg = "K is Helddown at least 1000 ms"
+	# Give the interval when C is released, -1 else, you could see intermediary interval (just one time)
+	# an example of use is to have a value following the time the key is down
+	interval = keyboard.getHeldDown(Key.C, [1000, 2000, 3000])
+	if interval > 9:
+		lastmsg = "interval (not released): " + str(interval) + " FYI value appears just one time)
+	if -1 < interval < 10:
+		lastmsg = "interval selected (released): " + str(interval) + " FYI value appears just one time)
 
 	# Get key(s) from direction of Pov (-1, 0 to 3)
 	# 2 ways to write:
