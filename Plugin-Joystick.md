@@ -15,7 +15,8 @@
         bool getClickedBip(int button, bool dblclick = false, int frequency = 300, int duration = 300)
 
 
-        bool getHeldDown(int button, int duration) => device.IsHeldDown(button, duration);
+        bool getHeldDown(int button, int duration)
+        bool getHeldDown(int button, IList<int> duration)
 
         // ****************** button getXstates in list, down, pressed and released **
         List<bool> getStates(int button, int state = 3 /* 1 down 2 Pressed, 4 Released */)
