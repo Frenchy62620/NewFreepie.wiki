@@ -96,7 +96,7 @@ T = int or Key for plugin Keyboard
 	if keyboard.getPressed(Key.A):
 		lastmsg = keyboard.getNamekey(int(Key.A)) + " is Pressed"
 
-	# -------------------- Test getHeldDown functions
+	# -------------------- Test getHeldDown function
 	# Test if K is down at least 1 seconde
 	if keyboard.getHeldDown(Key.K, 1000):
 		lastmsg = "K is Helddown at least 1000 ms"
@@ -109,6 +109,8 @@ T = int or Key for plugin Keyboard
 	if -1 < interval < 10:
 		lastmsg = "interval selected (released): " + str(interval) + " FYI value appears just one time)
 
+
+	# -------------------- Test getKeyFromPov function
 	# Get key(s) from direction of Pov (-1, 0 to 3)
 	# 2 ways to write:
 	# 1 list if only one key is needed
@@ -138,17 +140,15 @@ T = int or Key for plugin Keyboard
 		for k in range(0, len(list4)):
 			lastmsg = lastmsg + keyboard.getNamekey(int(list4[k])) + (", " if k <> len(list4) - 1 else " ]")		
 
-
+	# -------------------- Test setKey function
+	# When B is pressed, X is down during 1500ms
 	if keyboard.getPressed(Key.B):
 		keyboard.setKey(Key.X, True)
-		lastmsg = "status of X is " + str(keyboard.getDown(Key.X))
 		
 	if keyboard.getHeldDown(Key.X, 1500):
 		keyboard.setKey(Key.X, False)
-		lastmsg = "status of X is " + str(keyboard.getDown(Key.X))
+
 		
-
-
 	# display the message
 	if lastmsg <> "":
 		diagnostics.watch(lastmsg)
