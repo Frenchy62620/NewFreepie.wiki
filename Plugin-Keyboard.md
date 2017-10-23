@@ -96,10 +96,11 @@ T = int or Key for plugin Keyboard
 	if keyboard.getPressed(Key.A):
 		lastmsg = keyboard.getNamekey(int(Key.A)) + " is Pressed"
 
-
+	# -------------------- Test getHeldDown functions
 	# Test if K is down at least 1 seconde
 	if keyboard.getHeldDown(Key.K, 1000):
 		lastmsg = "K is Helddown at least 1000 ms"
+
 	# Give the interval when C is released, -1 else, you could see intermediary interval (just one time)
 	# an example of use is to have a value following the time the key is down
 	interval = keyboard.getHeldDown(Key.C, [1000, 2000, 3000])
