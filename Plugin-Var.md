@@ -1,5 +1,5 @@
        // *************** Pressed **************************************************************
-        bool getPressedBip(bool value, int frequency, int duration, string indexer)
+        bool getPressedBip(bool value, int frequency, int duration)
         bool getPressedSound(bool value, int id)
         bool getPressedSound(bool value, string audio)
         bool getPressed(bool value)
@@ -8,7 +8,7 @@
         bool getReleasedBip(bool value, int frequency, int duration)
         bool getReleasedSound(bool value, int id)
         bool getReleased(bool value)
-        List<bool> getStates(bool value, int state /* 1 down 2 Pressed, 4 Released */, string indexer)
+        List<bool> getStates(bool value, int state /* 1 down 2 Pressed, 4 Released */)
 
         // *************** single or double Clicked **************************************************        
         bool getClicked(bool value, bool doubleclick)
@@ -18,7 +18,7 @@
         bool getHeldDown(bool value, int lapse)
         bool getHeldDown(bool value, int[] lapse)
         // *************** repeat **************************************************************
-        bool repeat(bool value, int lapse, string indexer)
+        bool repeat(bool value, int lapse)
 
         void wait(int time)
 
