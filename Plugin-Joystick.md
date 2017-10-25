@@ -1,6 +1,6 @@
         // ****************** button getDown ****************************************
-       bool getDown(int button, bool value = true)
-       List<bool> getDown(IList<int> buttons, bool value = true)
+        bool getDown(int button, bool value = true)
+        List<bool> getDown(IList<int> buttons, bool value = true)
 
         // ****************** button getPressed *************************************
         bool getPressed(int button, bool value = true)
