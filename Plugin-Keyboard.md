@@ -12,8 +12,8 @@ T = int or Key for plugin Keyboard
         bool getClicked(T key, bool dblclick = false)    "if dblclick is True, test double clicked else single clicked
 
         // -----------------------  key Helddown -----------------------------------------
-        bool getHeldDown(T key, int duration)  "test if key is helDown at least time duration (in ms)
-        int getHeldDown(T key, int[] duration) "give the number of interval duration (see example)
+        int getHeldDown(T key, int nbvalue, int duration)
+
         string getNamekey(int i)
 
         bool getDown(T key)                                    "test if key is down
@@ -102,12 +102,14 @@ T = int or Key for plugin Keyboard
 		lastmsg = "K is Helddown at least 1000 ms"
 
 	# Give the interval when C is released, -1 else, you could see intermediary interval (just one time)
-	# an example of use is to have a value following the time the key is down
-	interval = keyboard.getHeldDown(Key.C, [1000, 2000, 3000])
+	# in this example, 
+	# 3 values are tested 1500, 3000 and 4500 and you hear one bip when each value is joined,
+	# following the time when the key is released, the value of interval will be given: 0, 1, 2 or 3 
+	interval = keyboard.getHeldDown(Key.C, 3, 1500)
 	if interval > 9:
-		lastmsg = "interval (not released): " + str(interval) + " FYI value appears just one time)
+		beep.play( 300, 300)
 	if -1 < interval < 10:
-		lastmsg = "interval selected (released): " + str(interval) + " FYI value appears just one time)
+		lastmsg = "interval selected (released): " + str(interval) + " FYI value appears just one time)"
 
 
 	# -------------------- Test getKeyFromPov function
