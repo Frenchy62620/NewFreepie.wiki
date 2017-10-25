@@ -18,8 +18,8 @@
         int getHeldDown(int button, int nbvalue, int duration)
 
         // ****************** button getXstates in list, down, pressed and released **
-        // 1 down 2 Pressed, 4 Released. If state not precised the default value is 3 down and pressed
-        List<bool> getStates(int button, int state = 3)
+        // 1 down 2 Pressed, 4 Released. You could mix the values...
+        List<bool> getStates(int button, int state)
 
         // *************** getPovDirection *************************************************************
 
