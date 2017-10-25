@@ -15,10 +15,9 @@
         bool getClickedBip(bool value, bool doubleclick, int frequency, int duration)
 
         // *************** heldDown **************************************************************
-        bool getHeldDown(bool value, int lapse)
-        bool getHeldDown(bool value, int[] lapse)
+        bool getHeldDown(bool value, int nbvalue, int duration)
         // *************** repeat **************************************************************
-        bool repeat(bool value, int lapse)
+        bool getRepeat(bool value, int duration)
 
         void wait(int time)
 
