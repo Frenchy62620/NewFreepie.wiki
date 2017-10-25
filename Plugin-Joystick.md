@@ -18,14 +18,8 @@
         int getHeldDown(int button, int nbvalue, int duration)
 
         // ****************** button getXstates in list, down, pressed and released **
-        List<bool> getStates(int button, int state = 3 /* 1 down 2 Pressed, 4 Released */)
-        {
-            List<bool> b = new List<bool>();
-            if ((state & 0x01) != 0) b.Add(device.IsDown(button));
-            if ((state & 0x02) != 0) b.Add(device.IsPressed(button));
-            if ((state & 0x04) != 0) b.Add(device.IsReleased(button));
-            return b;
-        }
+        // 1 down 2 Pressed, 4 Released. If state not precised the default value is 3 down and pressed
+        List<bool> getStates(int button, int state = 3)
 
         // *************** getPovDirection *************************************************************
 
