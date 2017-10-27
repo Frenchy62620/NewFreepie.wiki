@@ -32,17 +32,13 @@ when you use joystick(s), a log file (joy.log)is written in folder files_freepie
 so you could see name of joy, number of pov, number of buttons, 
 number and name of Axis and for each Axis id, Min and Max value...
 
-after you have to deal with the plugin joystick to associate each axis with
-State.X, State.Y, State.ZState.RotationX;
-                    break;
-                case 4:
-                    valueAxis = plugin.devices[Gx.subcmd2].State.RotationY;
-                    break;
-                case 5:
-                    valueAxis = plugin.devices[Gx.subcmd2].State.RotationZ;
-                    break;
-                case 6:
-                    valueAxis = plugin.devices[Gx.subcmd2].State.Sliders[0];
-                    break;
-                case 7:
-                    valueAxis = plugin.devices[Gx.subcmd2].State.Sliders[1];
+after you have to deal with the plugin joystick to associate each axis with:
+```
+    int x
+    int y
+    int z
+    int xRotation
+    int yRotation
+    int zRotation
+    int[] sliders (sliders[0] and sliders[1])
+```
