@@ -3,7 +3,7 @@ Its very interesting, for example, to create statup sequence for any plane..., o
 
 The syntax is  command;param, param,..., if more commands on a line, ! is the separator
 
-**For speech plugin, the principal command is S**
+**For speech plugin, the principal command is S, secondary Y, W, E, X, S**
 * SY       //Say hello -> SY;hello
 * SW       //wait speaking off before speech.say  SY;hello!SW;hello again
 * SE       //wait speaking false         SY;hello!SE!SY;hello again
@@ -16,11 +16,11 @@ The syntax is  command;param, param,..., if more commands on a line, ! is the se
 **For Wait plugin, the principal command is T  (tempo)**
 * T0       //wait 10s before beep action -> T0;10000!B0;1000
 
-**For Mouse plugin, the principal command is M**
+**For Mouse plugin, the principal command is M, secondary P, R**
 * MP //wait the button num 0 is pressed to continue next action (beep)     MP;0!B0;1000
 * MR //wait the button num 0 is released to continue next action (beep)    MR;0!B0;1000
 
-**For Joystick plugin, the principal command is J**
+**For Joystick plugin, the principal command is J, secondary P, R, E, X**
 * JPx //wait the button num 28 of joy1 is pressed to continue next action     JP1;28!B0;1000
 * JRx //wait the button num 28 of joy1 is released to continue next action    JR1;28!B0;1000
 * JXx //wait the value of axis    JR1;28!B0;1000
