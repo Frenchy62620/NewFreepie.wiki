@@ -17,8 +17,8 @@ The syntax is  command;param, param,..., if more commands on a line, ! is the se
 * T0       //wait 10s before beep action -> T0;10000!B0;1000
 
 **For Mouse plugin, the principal command is M**
-* MP //wait the button num 0 is pressed to continue next action     MP;0!B0;1000
-* MR //wait the button num 0 is released to continue next action    MR;0!B0;1000
+* MP //wait the button num 0 is pressed to continue next action (beep)     MP;0!B0;1000
+* MR //wait the button num 0 is released to continue next action (beep)    MR;0!B0;1000
 
 **For Joystick plugin, the principal command is J**
 * JPx //wait the button num 28 of joy1 is pressed to continue next action     JP1;28!B0;1000
