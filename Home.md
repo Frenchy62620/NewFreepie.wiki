@@ -24,17 +24,23 @@ samples of python script
 #
 if starting:
 	action = False
+        menu = -1
 if action:
 	if keyboard.getHeldDown(Key.E, 1, 4000) == 11:
 		keyboard.setKey(Key.E, False)
 		keyboard.getHeldDownStop(Key.E)
 		action = False
 else:
-	if speech.said("action"):
+	if speech.said("other"):
 		keyboard.setPressed(Key.E)
-	if speech.said("fouiller") or speech.said("balancer"):
-		fouiller = True
+	if speech.said("action"):
+		action = True
 		keyboard.setKey(Key.E, True)
+
+z = keyboard.getHeldDown(Key.C, 2, 1000)
+if 0 < z < 3:
+	menu = z
+diagnostics.watch(menu)
 ```
 getHeldDown
 
