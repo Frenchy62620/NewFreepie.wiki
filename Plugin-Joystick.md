@@ -14,8 +14,8 @@
         bool getClicked(int button, bool dblclick = false)
         bool getClickedBip(int button, bool dblclick = false, int frequency = 300, int duration = 300)
 
-
         int getHeldDown(int button, int nbvalue, int duration)
+        void getHeldDownStop(int button)
 
         // ****************** button getXstates in list, down, pressed and released **
         // 1 down 2 Pressed, 4 Released. You could mix the values...
