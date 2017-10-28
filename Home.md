@@ -50,7 +50,7 @@ to identify a joystick in a python script, you have 3 solutions:
 1) use the formulation joystick[id] -> you have to use the Id from xml file joy.log
 2) use the formulation with the name of joy joystick["T.16000M"] or joystick["T.16000M", 0] and joystick["T.16000M", 1], if you have same name for more joysticks
 3) inside batch file you could use the command 'JXidscript;param0, param1...'
-where idscript is the ID_SCRIPT from log file
+where idscript is the ID_SCRIPT from log file (there is no reason Id = ID_SCRIPT, that depends how you write your python script and what formulation are you using)
 
 So for each joystick, you have 2 identification number, 1 for python directly inside script and another for batch file (see [Script file page](https://github.com/Frenchy62620/NewFreepie/wiki/Script-file)) 
 
