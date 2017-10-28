@@ -52,7 +52,7 @@ to identify a joystick in a python script, you have 3 solutions:
 3) inside batch file you could use the command 'JXidscript;param0, param1...'
 where idscript is the ID_SCRIPT from log file
 
-So for each joystick, you have 2 identification number, 1 for python directly inside script and another for batch file ( 
+So for each joystick, you have 2 identification number, 1 for python directly inside script and another for batch file (see [Script file page](https://github.com/Frenchy62620/NewFreepie/wiki/Script-file)) 
 
 after you have to deal with the plugin joystick to associate each axis with:
 ```
