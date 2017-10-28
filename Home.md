@@ -1,6 +1,42 @@
 Welcome to the NewFreepie wiki!
 
 Informations:
+# **1) Common functions**
+
+Some functions are common to plugin (the most)
+
+**getDown**, test if objet is pressed or pushed
+**getPressed**, test if state's objet changes (from False to True) so the result is true only one time
+**getReleased**, test if state's objet changes (from True to False) so the result is true only one time
+**getHeldDown**, test if objet when true, joins some values of time
+samples of python script
+```
+#first script
+# syntax getHeldDown(objet, nbvalue, value1[, value2,..., value9])   nbvalue: min = 1, max = 9
+# when objet is true the time is recorded
+# when timelapse is between 0 and value1, the result is 10
+# when timelapse is between value1 and value2, the result is 11
+# ...
+# when timelapse is greater then value9, the result is 19
+# 
+# if you test getHelDown and the state of objet goes to False, you have the same value minus 10
+# you could choose either to test intermediary values ou final value, following your programmation
+#
+if starting:
+	action = False
+if action:
+	if keyboard.getHeldDown(Key.E, 1, 4000) == 11:
+		keyboard.setKey(Key.E, False)
+		keyboard.getHeldDownStop(Key.E)
+		action = False
+else:
+	if speech.said("action"):
+		keyboard.setPressed(Key.E)
+	if speech.said("fouiller") or speech.said("balancer"):
+		fouiller = True
+		keyboard.setKey(Key.E, True)
+```
+getHeldDown
 
 when you use joystick(s), a log file (joy.log)is written in folder files_freepie/joysticks
 
