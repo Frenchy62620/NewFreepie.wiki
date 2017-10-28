@@ -25,6 +25,7 @@ samples of python script
 if starting:
 	action = False
         menu = -1
+        bip = -1
 if action:
 	if keyboard.getHeldDown(Key.E, 1, 4000) == 11:
 		keyboard.setKey(Key.E, False)
@@ -37,8 +38,12 @@ else:
 		action = True
 		keyboard.setKey(Key.E, True)
 
-z = keyboard.getHeldDown(Key.C, 2, 1000)
-if 0 < z < 3:
+z = keyboard.getHeldDown(Key.C, 2, 2000)
+if z > 10 and bip <> z:
+	bip = z
+	beep.play(300, 300)
+
+if 0 <= z <= 2:
 	menu = z
 diagnostics.watch(menu)
 ```
