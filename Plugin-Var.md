@@ -16,6 +16,7 @@
 
         // *************** heldDown **************************************************************
         bool getHeldDown(bool value, int nbvalue, int duration)
+        void getHeldDownStop(bool value, int nbvalue, int duration)
         // *************** repeat **************************************************************
         bool getRepeat(bool value, int duration)
 
