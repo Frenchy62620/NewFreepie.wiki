@@ -5,11 +5,12 @@ Informations:
 
 Some functions are common to plugin (the most)
 
-**getDown**, test if objet is pressed or pushed
-**getPressed**, test if state's objet changes (from False to True) so the result is true only one time
-**getReleased**, test if state's objet changes (from True to False) so the result is true only one time
-**getHeldDown**, test if objet when true, joins some values of time
-samples of python script
+**getDown**, test if objet is pressed or pushed<br>
+**getPressed**, test if state's objet changes (from False to True) so the result is true only one time<br>
+**getReleased**, test if state's objet changes (from True to False) so the result is true only one time<br>
+**getHeldDown**, test if objet when true, joins some values of time<br>
+
+sample of python script
 ```
 #first script
 # syntax getHeldDown(objet, nbvalue, value1[, value2,..., value9])   nbvalue: min = 1, max = 9
