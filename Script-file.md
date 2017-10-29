@@ -26,14 +26,14 @@ The syntax is  command;param, param,..., if more commands on a line, ! is the se
 * JXx //wait the value of {axis 1 of joy 1} >= 5000 and continue (beep)   JX1;1:>=:5000!B0;1000<br>
                       the formulation of command is: JX{ID_SCRIPT}:numAxis:operande:value<br>
 
-**value of NumAxis:**
+**value of NumAxis:**                         **value of Operande:**
 ```
-                0 X
-                1 Y
-                2 Z
-                3 RotationX
-                4 RotationY
-                5 RotationZ
+                0 X                                           == (equal)
+                1 Y                                           <> (not equal)
+                2 Z                                           >  (> 0)
+                3 RotationX                                   >= (>= 0)
+                4 RotationY                                   <  (< 0)
+                5 RotationZ                                   <= (<= 0)
                 6 Sliders[0]
                 7 Sliders[1]
 ```
