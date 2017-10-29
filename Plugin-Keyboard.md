@@ -13,6 +13,7 @@ T = int or Key for plugin Keyboard
 
         // -----------------------  key Helddown -----------------------------------------
         int getHeldDown(T key, int nbvalue, int duration)
+        void getHeldDownStop(T key)
 
         string getNamekey(int i)
 
