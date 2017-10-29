@@ -9,7 +9,8 @@ Some functions are common to plugin (the most)
 **getPressed**, test if state's objet changes (from False to True) so the result is true only one time<br>
 **getReleased**, test if state's objet changes (from True to False) so the result is true only one time<br>
 **getHeldDown**, test if objet when true, joins some values of time<br>
-
+**getHeldDownStop**, following the programmation, you need to kill the HeldDown action<br>
+**getRepeat**, send True every lapse of time defined (just inside var plugin)<br>
 sample of python script
 ```
 #first script
@@ -47,10 +48,16 @@ if z > 10 and bip <> z:
 if 0 <= z <= 2:
 	menu = z
 diagnostics.watch(menu)
-```
-getHeldDown
 
-when you use joystick(s), a log file (joy.log)is written in folder files_freepie/joysticks
+#test repeat, when V is down, beep every sec
+a = keyboard.getDown(Key.V)
+
+if var.getRepeat(a, 1000):
+	beep.play(300, 300)
+```
+
+
+when you use joystick(s), a log file (joy.log) is written in folder files_freepie/joysticks
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
