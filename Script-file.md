@@ -25,9 +25,8 @@ The syntax is  command;param, param,..., if more commands on a line, ! is the se
 * JRx //wait the button num 28 of joy1 is released to continue next action    JR1;28!B0;1000
 * JXx //wait the value of axis >= 5000 and continue (beep)   JX1;1:>=:5000!B0;1000<br>
                       the formulation of command is: JX{ID_SCRIPT}:numAxis:operande:value<br>
-```
-value of NumAxis:
 
+**value of NumAxis:**```
                 0 X
                 1 Y
                 2 Z
@@ -36,8 +35,8 @@ value of NumAxis:
                 5 RotationZ
                 6 Sliders[0]
                 7 Sliders[1]
-
-value of Operande:
+```
+**value of Operande:**```
                 == equal
                 <> not equal
                 >  > 0
