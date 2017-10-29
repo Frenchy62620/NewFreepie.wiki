@@ -11,9 +11,10 @@ Some functions are common to plugin (the most)
 **getHeldDown**, test if objet when true, joins some values of time<br>
 **getHeldDownStop**, following the programmation, you need to kill the HeldDown action<br>
 **getRepeat**, send True every lapse of time defined (just inside var plugin)<br>
+
 sample of python script
 ```
-#first script
+# beginning script
 # syntax getHeldDown(objet, nbvalue, value1[, value2,..., value9])   nbvalue: min = 1, max = 9
 # when objet is true the time is recorded
 # when timelapse is between 0 and value1, the result is 10
@@ -54,6 +55,7 @@ a = keyboard.getDown(Key.V)
 
 if var.getRepeat(a, 1000):
 	beep.play(300, 300)
+# end script
 ```
 
 
