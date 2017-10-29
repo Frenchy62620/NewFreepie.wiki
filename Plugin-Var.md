@@ -49,15 +49,20 @@
 		lastmsg = "S is Released"
 
 	# -------------------- funny Test
-	if var.getPressed(keyboard.getHeldDown(Key.K, 1000)):
+	if var.getPressed(keyboard.getHeldDown(Key.K, 1, 1000) == 11):
 		lastmsg = "is True after key down during 1000 ms, one time.."
 
 	# Give the interval when C is released, -1 else, you could see intermediary interval (just one time)
 	# an example of use is to have a value following the time the key is down
-	interval = keyboard.getHeldDown(Key.C, [1000, 2000, 3000])
-	if var.getPressed(interval == 2):
-		lastmsg = "interval 2 selected!!)
-
+	interval = keyboard.getHeldDown(Key.C, 3, 1000)
+	if interval == 3:
+		lastmsg = "interval 3 selected!!"
+	if interval == 2:
+		lastmsg = "interval 2 selected!!"
+	if interval == 1:
+		lastmsg = "interval 1 selected!!"
+	if interval == 0:
+		lastmsg = "interval 0 selected!!"
 		
 	# display the message
 	if lastmsg <> "":
