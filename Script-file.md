@@ -23,7 +23,7 @@ The syntax is  command;param, param,..., if more commands on a line, ! is the se
 **For Joystick plugin, the principal command is J, secondary P, R, E, X**
 * JPx //wait the button num 28 of joy1 is pressed to continue next action     JP1;28!B0;1000
 * JRx //wait the button num 28 of joy1 is released to continue next action    JR1;28!B0;1000
-* JXx //wait the value of axis 1 of joy 1 >= 5000 and continue (beep)   JX1;1:>=:5000!B0;1000<br>
+* JXx //wait the value of {axis 1 of joy 1} >= 5000 and continue (beep)   JX1;1:>=:5000!B0;1000<br>
                       the formulation of command is: JX{ID_SCRIPT}:numAxis:operande:value<br>
 
 **value of NumAxis:**
