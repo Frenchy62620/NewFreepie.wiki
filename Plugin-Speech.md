@@ -1,6 +1,6 @@
         // ****************** say function ****************************************
-        void selectVoice(string name)
-        void sayone(string text)  // just say the text one time (wait change)
+        void selectVoice(string name)  // select the voice
+        void sayone(string text)       // just say the text one time (wait change)
         void say(string text)
         void say(int select, IList<string> text)
         void say(IList<bool> value, IList<string> text)
