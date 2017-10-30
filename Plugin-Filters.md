@@ -33,8 +33,8 @@ Deadzone centre 10%, Deadzone extremity 10%, 30% of attenuation, attenuation coe
 
 Example: y = filters.CustomCurveL(x , [0,0,  5,0,  65,70,  75,70,  90,100,   100,100])       x € [0, 100]<br>
 In this example, we consider x is in range [0, 100] (no xMin and xMax values defined).<br>
-first point x = 0, y = 0, second point x = 5, y = 0, so for x varying from 0 to 5, y is varying from 0 to 0<br>
-third point x = 65, y = 70, so for x varying from 5 to 65, y is varying from 0 to 70 and so on…<br>
+first point (0, 0), second point (5, 0), so for x varying from 0 to 5, y keeps value 0<br>
+third point (65, 70, so for x varying from 5 to 65, y is varying from 0 to 70 and so on…<br>
 
 ![Curve 5](https://github.com/Frenchy62620/FreePie_001/blob/master/filters5.png)
 
