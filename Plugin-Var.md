@@ -40,7 +40,7 @@
 
 	# Test pressed and released S,
 	s = keyboard.getDown(Key.S)
-	if var.getPressed(Key.S):
+	if var.getPressed(s):
 		lastmsg = "S is Pressed"
 	if var.getReleased(s):
 		lastmsg = "S is Released"
