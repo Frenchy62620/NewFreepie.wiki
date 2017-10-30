@@ -2,26 +2,39 @@
     double mapRange(x, xMin, xMax, yMin, yMax)        // Translate the value x from range [xMin, xMax] to [yMin, yMax]
     double ensureMapRange(x, xMin, xMax, yMin, yMax)  // same than mapRange but more secure 
 
-    // ****************** curves ****************************************
+    // ****************** curves linear ****************************************
     double CurveL(x, xMax, deadzoneX, deadzoneC, alpha = 1) 
+    x belongs (€) [-xMax, xMax] and only for curves which have symetric coordinates –x, x
+    deadzoneX = deadzone at ends of the race of the joystick € [0, 1], beginning and ending.
+    deadzoneC = deadzone at middle of race of the joystick € [0, 1]
+    alpha is the attenuation coefficient of the respons € [0, 1]  (optional value)
 
-to do
+    Gives the answer of the joystick following the possibility to apply some settings to the answer.
+    The answer is linear (L). Dont use this function with x not in range [-xMax, xMax] ([-100, 100], [-16383, 16383]…).
+Example 1 : 	y = filters.CurveL(Axis.x , 100, 0, 0) 			x € [-100, 100]<br>
+No deadzone and no attenuation, attenuation coefficient = 1.
 
 ![Curve 1](https://github.com/Frenchy62620/FreePie_001/blob/master/filters1.png)
 
-to do
+Example 2 : 	y = filters.CurveL(Axis.x , 100, 0, 0.1) 		x € [-100, 100]<br>
+DeadzoneC = 10%, no attenuation.
 
 ![Curve 2](https://github.com/Frenchy62620/FreePie_001/blob/master/filters2.png)
 
-to do
+Example 3 : 	y = filters.CurveL(Axis.x , 100, 0.1, 0.1) 		x € [-100, 100]<br>
+DeadzoneC = 10%, DeadzoneX = 10%, no attenuation.
 
 ![Curve 3](https://github.com/Frenchy62620/FreePie_001/blob/master/filters3.png)
 
-to do
+Example 4 : 	y = filters.CurveL(Axis.x , 100, 0.1, 0.1, 0.7) 		x € [-100, 100]<br>
+Deadzone centre 10%, Deadzone extremity 10%, 30% of attenuation, attenuation coefficient = 0.7.
 
 ![Curve 4](https://github.com/Frenchy62620/FreePie_001/blob/master/filters4.png)
 
-Example: y = filters.CustomCurveL(x , [0,0,  5,0,  65,70,  75,70,  90,100,   100,100])       x € [0, 100]
+Example: y = filters.CustomCurveL(x , [0,0,  5,0,  65,70,  75,70,  90,100,   100,100])       x € [0, 100]<br>
+In this example, we consider x is in range [0, 100] (no xMin and xMax values defined).<br>
+first point x = 0, y = 0, second point x = 5, y = 0, so for x varying from 0 to 5, y is varying from 0 to 0<br>
+third point x = 65, y = 70, so for x varying from 5 to 65, y is varying from 0 to 70 and so on…<br>
 
 ![Curve 5](https://github.com/Frenchy62620/FreePie_001/blob/master/filters5.png)
 
