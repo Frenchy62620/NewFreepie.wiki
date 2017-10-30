@@ -1,8 +1,10 @@
-//*** scale changes *** 
-double mapRange(x, xMin, xMax, yMin, yMax)        // Translate the value x from range [xMin, xMax] to [yMin, yMax]
-double ensureMapRange(x, xMin, xMax, yMin, yMax)  // same than mapRange but more secure  
-double CurveL(x, xMax, deadzoneX, deadzoneC, alpha = 1) 
-***
+    // ****************** scale changes ****************************************
+    double mapRange(x, xMin, xMax, yMin, yMax)        // Translate the value x from range [xMin, xMax] to [yMin, yMax]
+    double ensureMapRange(x, xMin, xMax, yMin, yMax)  // same than mapRange but more secure 
+
+    // ****************** curves ****************************************
+    double CurveL(x, xMax, deadzoneX, deadzoneC, alpha = 1) 
+
 to do
 
 ![Curve 1](https://github.com/Frenchy62620/FreePie_001/blob/master/filters1.png)
