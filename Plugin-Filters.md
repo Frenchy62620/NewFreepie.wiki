@@ -11,22 +11,22 @@
 
     Gives the answer of the joystick following the possibility to apply some settings to the answer.
     The answer is linear (L). Dont use this function with x not in range [-xMax, xMax] ([-100, 100], [-16383, 16383]…).
-Example 1 : 	y = filters.CurveL(Axis.x , 100, 0, 0) 			x € [-100, 100]<br>
+Example 1 : 	y = filters.CurveL(x , 100, 0, 0) 			x € [-100, 100]<br>
 No deadzone and no attenuation, attenuation coefficient = 1.
 
 ![Curve 1](https://github.com/Frenchy62620/FreePie_001/blob/master/filters1.png)
 
-Example 2 : 	y = filters.CurveL(Axis.x , 100, 0, 0.1) 		x € [-100, 100]<br>
+Example 2 : 	y = filters.CurveL(x , 100, 0, 0.1) 		x € [-100, 100]<br>
 DeadzoneC = 10%, no attenuation.
 
 ![Curve 2](https://github.com/Frenchy62620/FreePie_001/blob/master/filters2.png)
 
-Example 3 : 	y = filters.CurveL(Axis.x , 100, 0.1, 0.1) 		x € [-100, 100]<br>
+Example 3 : 	y = filters.CurveL(x , 100, 0.1, 0.1) 		x € [-100, 100]<br>
 DeadzoneC = 10%, DeadzoneX = 10%, no attenuation.
 
 ![Curve 3](https://github.com/Frenchy62620/FreePie_001/blob/master/filters3.png)
 
-Example 4 : 	y = filters.CurveL(Axis.x , 100, 0.1, 0.1, 0.7) 		x € [-100, 100]<br>
+Example 4 : 	y = filters.CurveL(x , 100, 0.1, 0.1, 0.7) 		x € [-100, 100]<br>
 Deadzone centre 10%, Deadzone extremity 10%, 30% of attenuation, attenuation coefficient = 0.7.
 
 ![Curve 4](https://github.com/Frenchy62620/FreePie_001/blob/master/filters4.png)
