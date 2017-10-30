@@ -1,12 +1,9 @@
        // *************** Pressed **************************************************************
-        bool getPressedBip(bool value, int frequency, int duration)
-        bool getPressedSound(bool value, int id)
-        bool getPressedSound(bool value, string audio)
         bool getPressed(bool value)
+        bool getPressedBip(bool value, int frequency, int duration)
 
         // *************** Released **************************************************************
         bool getReleasedBip(bool value, int frequency, int duration)
-        bool getReleasedSound(bool value, int id)
         bool getReleased(bool value)
         List<bool> getStates(bool value, int state /* 1 down 2 Pressed, 4 Released */)
 
