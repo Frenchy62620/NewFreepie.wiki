@@ -1,0 +1,1 @@
+When you see **IList<int>** in function, its just a python list of int like [1,3,4]
