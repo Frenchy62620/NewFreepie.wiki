@@ -39,8 +39,7 @@ third point (65, 70, so for x varying from 5 to 65, y is varying from 0 to 70 an
 ![Curve 5](https://github.com/Frenchy62620/FreePie_001/blob/master/filters5.png)
 
     // ****************** curves personal ****************************************
-    void compileFunction(string curvefile)      // curvefile is code of MyFunction in folder FreePie/files_freepie/curves
- 
+    void compileFunction(string curvefile)  
 
 ```
 // Example: file curve1.txt in folder FreePie/files_freepie/curves
