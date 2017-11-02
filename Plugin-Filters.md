@@ -1,16 +1,22 @@
     // ****************** scale changes ****************************************
-    double mapRange(x, xMin, xMax, yMin, yMax)        // Translate the value x from range [xMin, xMax] to [yMin, yMax]
-    double ensureMapRange(x, xMin, xMax, yMin, yMax)  // same than mapRange but more secure 
+
+    // Translate the value x from range [xMin, xMax] to [yMin, yMax]
+    double mapRange(x, xMin, xMax, yMin, yMax)
+
+    // same than mapRange but more secure      
+    double ensureMapRange(x, xMin, xMax, yMin, yMax)  
 
     // ****************** curves linear ****************************************
     double CurveL(x, xMax, deadzoneX, deadzoneC, alpha = 1) 
+
     x belongs (€) [-xMax, xMax] and only for curves which have symetric coordinates –x, x
     deadzoneX = deadzone at ends of the race of the joystick € [0, 1], beginning and ending.
     deadzoneC = deadzone at middle of race of the joystick € [0, 1]
     alpha is the attenuation coefficient of the respons € [0, 1]  (optional value)
 
     Gives the respons of the joystick following the possibility to apply some settings to the answer.
-    The answer is linear (L). Dont use this function with x not in range [-xMax, xMax] ([-100, 100], [-16383, 16383]…).
+    The respons is linear (L).
+    Dont use this function with x not in range [-xMax, xMax] ([-100, 100], [-16383, 16383]…).
 Example 1 : 	y = filters.CurveL(x , 100, 0, 0) 			x € [-100, 100]<br>
 No deadzone and no attenuation, attenuation coefficient = 1.
 
