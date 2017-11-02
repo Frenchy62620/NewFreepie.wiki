@@ -71,9 +71,9 @@ namespace UserFunction    //always keep this name, dont change...
 **Script python:**
 ```
 if starting:
-	compileFunction("curve1.txt")
+	filters.compileFunction("curve1.txt")
 
-diagnostic.watch(filters.MyFunction(0.4, 0.3)):
+diagnostics.watch(filters.MyFunction(0.4, 0.3)):
 ```  
 
 **Example2: file curve2.txt in folder FreePie/files_freepie/curves**
@@ -88,11 +88,11 @@ namespace UserFunction    //always keep this name, dont change...
          // param is used as function indice
 	 return param == 0 ?  MyFunction0(x) : MyFunction1(x));
       }
-      private static double MyFunction1(double x)
+      private static double MyFunction0(double x)
       {
 	 return x * 2;
       }
-      private static double MyFunction2(double x)
+      private static double MyFunction1(double x)
       {
 	 return x * 2 + 4;
       }
@@ -103,10 +103,10 @@ namespace UserFunction    //always keep this name, dont change...
 **Script python:**
 ```
 if starting:
-	compileFunction("curve2.txt")
+	filters.compileFunction("curve2.txt")
 
-diagnostic.watch(filters.MyFunction(1, 0))
-diagnostic.watch(filters.MyFunction(1, 1))
+diagnostics.watch(filters.MyFunction(1, 0))
+diagnostics.watch(filters.MyFunction(1, 1))
 ```
 **Be careful**<br>
 The dll CurveAssembly.dll is created, during the compilation (in folder curves)<br>
