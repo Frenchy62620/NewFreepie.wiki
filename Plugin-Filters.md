@@ -9,7 +9,7 @@
     deadzoneC = deadzone at middle of race of the joystick € [0, 1]
     alpha is the attenuation coefficient of the respons € [0, 1]  (optional value)
 
-    Gives the answer of the joystick following the possibility to apply some settings to the answer.
+    Gives the respons of the joystick following the possibility to apply some settings to the answer.
     The answer is linear (L). Dont use this function with x not in range [-xMax, xMax] ([-100, 100], [-16383, 16383]…).
 Example 1 : 	y = filters.CurveL(x , 100, 0, 0) 			x € [-100, 100]<br>
 No deadzone and no attenuation, attenuation coefficient = 1.
@@ -38,5 +38,7 @@ third point (65, 70, so for x varying from 5 to 65, y is varying from 0 to 70 an
 
 ![Curve 5](https://github.com/Frenchy62620/FreePie_001/blob/master/filters5.png)
 
-to do
+    // ****************** curves personal ****************************************
+    void compileFunction(string curvefile)      // curvefile is code of MyFunction in folder FreePie/files_freepie/curves
+ 
 
