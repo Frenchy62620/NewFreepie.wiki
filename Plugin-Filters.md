@@ -98,5 +98,5 @@ diagnostic.watch(filters.MyFunction(1, 0))
 diagnostic.watch(filters.MyFunction(1, 1))
 ```
 **Be careful**<br>
-The dll built during the compilation, is CurveAssembly.dll (in folder curves)<br>
+The dll CurveAssembly.dll is created, during the compilation (in folder curves)<br>
 Only one compilation is authorized, if you want to launch another compilation, you have to quit and relaunch FreePie
