@@ -18,7 +18,8 @@
 
     Gives the respons of the joystick following the possibility
        to apply some settings to the respons. The respons is linear (L).
-    Dont use this function with x not in range [-xMax, xMax] ([-100, 100], [-16383, 16383]…).
+    Dont use this function with x not in range [-xMax, xMax] 
+                     ([-100, 100], [-16383, 16383]…).
 Example 1 : 	y = filters.CurveL(x , 100, 0, 0) 			x € [-100, 100]<br>
 No deadzone and no attenuation, attenuation coefficient = 1.
 
