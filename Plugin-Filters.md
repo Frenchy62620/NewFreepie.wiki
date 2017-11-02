@@ -43,7 +43,7 @@ third point (65, 70, so for x varying from 5 to 65, y is varying from 0 to 70 an
     double MyFunction(double x, double param) // execute the function Myfunction
       param could be used as parameters for the function
 
-Example1: file curve1.txt in folder FreePie/files_freepie/curves
+**Example1: file curve1.txt in folder FreePie/files_freepie/curves**
 ```
 using System;
 namespace UserFunction    //always keep this name, dont change...
@@ -65,9 +65,10 @@ if starting:
 	compileFunction("curve1.txt")
 
 diagnostic.watch(filters.MyFunction(0.4, 0.3)):
-  
+```  
 
-// Example2: file curve2.txt in folder FreePie/files_freepie/curves
+**Example2: file curve2.txt in folder FreePie/files_freepie/curves**
+```
 using System;
 namespace UserFunction    //always keep this name, dont change...
 {                
