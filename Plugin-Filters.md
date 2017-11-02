@@ -44,8 +44,12 @@ third point (65, 70, so for x varying from 5 to 65, y is varying from 0 to 70 an
 Example: file curve1.txt in folder FreePie/files_freepie/curves
 
     // ****************** scale changes ****************************************
- using System;
- namespace FreePIE.Core.ScriptEngine.Globals.ScriptHelpers
+    double mapRange(x, xMin, xMax, yMin, yMax)        // Translate the value x from range [xMin, xMax] to [yMin, yMax]
+    double ensureMapRange(x, xMin, xMax, yMin, yMax)  // same than mapRange but more secure 
+
+
+using System;
+namespace FreePIE.Core.ScriptEngine.Globals.ScriptHelpers
 	{                
 		public class BinaryFunction
 		{                
