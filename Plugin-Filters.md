@@ -46,8 +46,6 @@ Example: file curve1.txt in folder FreePie/files_freepie/curves
     // ****************** scale changes ****************************************
     double mapRange(x, xMin, xMax, yMin, yMax)        // Translate the value x from range [xMin, xMax] to [yMin, yMax]
     double ensureMapRange(x, xMin, xMax, yMin, yMax)  // same than mapRange but more secure 
-
-
 using System;
 namespace FreePIE.Core.ScriptEngine.Globals.ScriptHelpers
 	{                
