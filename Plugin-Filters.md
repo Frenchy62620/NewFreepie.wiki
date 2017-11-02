@@ -94,7 +94,7 @@ namespace UserFunction    //always keep this name, dont change...
 **Script python:**
 ```
 if starting:
-	compileFunction("curv2.txt")
+	compileFunction("curve2.txt")
 
 diagnostic.watch(filters.MyFunction(1, 0))
 diagnostic.watch(filters.MyFunction(1, 1))
