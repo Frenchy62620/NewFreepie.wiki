@@ -41,18 +41,19 @@ third point (65, 70, so for x varying from 5 to 65, y is varying from 0 to 70 an
     // ****************** curves personal ****************************************
     void compileFunction(string curvefile)      // curvefile is code of MyFunction in folder FreePie/files_freepie/curves
  
-Example: file curve1.txt in folder FreePie/files_freepie/curves
+
 ```
+// Example: file curve1.txt in folder FreePie/files_freepie/curves
 using System;
 namespace FreePIE.Core.ScriptEngine.Globals.ScriptHelpers
+{                
+	public class BinaryFunction
 	{                
-		public class BinaryFunction
-		{                
-			public static double MyFunction(double x, double param)
-			{
-				// y = (1 - param) * x + param * (x ^ 3)   param € [0, 1] and x € [-1, 1]
-				return (1 - param) * x + param * (Math.Pow(x, 3));
-			}
+		public static double MyFunction(double x, double param)
+		{
+			// y = (1 - param) * x + param * (x ^ 3)   param € [0, 1] and x € [-1, 1]
+			return (1 - param) * x + param * (Math.Pow(x, 3));
 		}
-	};
+	}
+};
 ```
