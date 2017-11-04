@@ -43,15 +43,15 @@ Syntax:
 ```
 DX;CDU_SYS 1
 ```
-* DW             // send group ofcommands to DCS    
+* DW             // send group of commands (same category) to DCS    
 Syntax: 3 types 
 ```
-DW;CDU_:500:SYS:LSK_3R  equivalent to:
-      T0;300!DX;CDU_SYS 1!T0;500!DX;CDU_SYS 0!T0;500!CDU_LSK_3R 1!T0;500!CDU_LSK_3R 0
-Dw;CDU_SYS:500          equivalent to:
-      T0;300!DX;CDU_SYS 1!T0;500!DX;CDU_SYS 0 
-DW;CDU_SYS              equivalent to:
+DW;CDU_SYS              equivalent to: (default waiting is 300ms)
       T0;300!DX;CDU_SYS 1!T0;300!DX;CDU_SYS 0
+Dw;CDU_SYS:500          equivalent to: (change waiting to 500ms)
+      T0;300!DX;CDU_SYS 1!T0;500!DX;CDU_SYS 0 
+DW;CDU_:500:SYS:LSK_3R  equivalent to: (category CDU_ and waiting to 500ms)
+      T0;300!DX;CDU_SYS 1!T0;500!DX;CDU_SYS 0!T0;500!CDU_LSK_3R 1!T0;500!CDU_LSK_3R 0
 ```
 * SE       //wait speaking false         SY;hello!SE!SY;hello again
 * SX       // SX;text   => equal to SW;text!SE
