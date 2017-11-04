@@ -44,8 +44,10 @@ DX;command          send command to DCS
 * DW       //wait speaking off before speech.say  SY;hello!SW;hello again
 Syntax:<br>
 ```
-DW;CDU_:500:SYS:LSK_3R  -> T0;300!DX;CDU_SYS 1!T0;500!DX;CDU_SYS 0!T0;500!CDU_LSK_3R 1!T0;500!CDU_LSK_3R 0
-Dw;CDU_SYS:500          -> T0;300!DX;CDU_SYS 1!T0;500!DX;CDU_SYS 0 
+DW;CDU_:500:SYS:LSK_3R  equivalent to:
+         T0;300!DX;CDU_SYS 1!T0;500!DX;CDU_SYS 0!T0;500!CDU_LSK_3R 1!T0;500!CDU_LSK_3R 0
+Dw;CDU_SYS:500          equivalent to:
+         T0;300!DX;CDU_SYS 1!T0;500!DX;CDU_SYS 0 
 DW;CDU_SYS              -> T0;300!DX;CDU_SYS 1!T0;300!DX;CDU_SYS 0
 ```
 * SE       //wait speaking false         SY;hello!SE!SY;hello again
