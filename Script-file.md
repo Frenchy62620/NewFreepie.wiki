@@ -59,30 +59,32 @@ Syntax: 2 types
 ```
 sample of batch (direct move):
 
-# UHF [2,3,A][0-9][0-9].[0-9][0,25,50,75] 225.000 to 399.975 -> (3.3)
+# for DCS A-10C
+# UHF [2,3,A][0-9][0-9].[0-9][0,25,50,75]  -> (3.3 or abc.def)
 SW;set UHF frequency        
 C0!KD;78:79!KK5!KH;100!KU;79:78	# wait Enter up LeftShift = 78 LeftWindowsKey = 79
-DU;0:UHF_100MHZ_SEL:3.3:0.1:2,3,A
-DU;0:UHF_10MHZ_SEL:3.3:1.1:0-9
-DU;0:UHF_1MHZ_SEL:3.3:2.1:0-9
-DU;0:UHF_POINT1MHZ_SEL:3.3:3.1:0-9
-DU;0:UHF_POINT25_SEL:3.3:4.2:00,25,50,75	
+DU;0:UHF_100MHZ_SEL:3.3:0.1:2,3,A          # a  = 2 or 3 or A
+DU;0:UHF_10MHZ_SEL:3.3:1.1:0-9             # b  = 0 to 9        
+DU;0:UHF_1MHZ_SEL:3.3:2.1:0-9              # c  = 0 to 9 
+DU;0:UHF_POINT1MHZ_SEL:3.3:3.1:0-9         # d  = 0 to 9 
+DU;0:UHF_POINT25_SEL:3.3:4.2:00,25,50,75   # ef = 00 or 25 or 50 or 75
 SX;end
 
 3.3 is the format of rotator
-0.1 is car at position 0, length = 1 car (2 or 3 or A) 
-1.1 is car at position 1, length = 1 car (0 to 9)
-4.2 is car at position 4, length = 2 car (00 or 25 or 50 or 75) 
+ a -> 0.1 is car at position 0, length = 1 car (2 or 3 or A) 
+ b -> 1.1 is car at position 1, length = 1 car (0 to 9)
+ef -> 4.2 is car at position 4, length = 2 car (00 or 25 or 50 or 75) 
 
 sample of batch (DEC/INC move):
 
-# VHF_AM [3-15][0-9].[0-9][0,25,50,75] 116.000 to 151.975 -> (2.3)
+# for DCS A-10C
+# VHF_AM [3-15][0-9].[0-9][0,25,50,75]  -> (3.3 or abc.def)
 SW;set VHF_AM frequency        
 C0!KD;78:79!KK1!KH;100!KU;79:78	# wait Enter up LeftShift = 78 LeftWindowsKey = 79
-DR;4494,15,0:VHFAM_FREQ1:3.3:0.2:3-15
-DR;4494,240,4:VHFAM_FREQ2:3.3:2.1:0-9
-DR;4494,3840,8:VHFAM_FREQ3:3.3:3.1:0-9
-DR;4494,28672,12:VHFAM_FREQ4:3.3:4.2:0,25,50,75
+DR;4494,15,0:VHFAM_FREQ1:3.3:0.2:3-15               # ab = 0 to 15
+DR;4494,240,4:VHFAM_FREQ2:3.3:2.1:0-9               # c  = 0 to 9
+DR;4494,3840,8:VHFAM_FREQ3:3.3:3.1:0-9              # d  = 0 to 9
+DR;4494,28672,12:VHFAM_FREQ4:3.3:4.2:0,25,50,75     # ef = 00 or 25 or 50 or 75
 SX;end
 ```
 * DF             // to do
