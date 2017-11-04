@@ -38,6 +38,7 @@ The syntax is  command;param, param,..., if more commands on a line, ! is the se
                 7 Sliders[1]
 ```
 **For DCS plugin, the principal command is D, secondary X, W, F, R, O**
+You have to be connected with DCS via DCS-BIOS 
 * DX             // send only onecommand to DCS  
 Syntax:
 ```
@@ -56,7 +57,7 @@ DW;CDU_:500:SYS:LSK_3R  equivalent to: (category CDU_ and waiting to 500ms)
 * DR             // play with rotator (2 types: DEC/INC move and direct move)
 Syntax: 2 types
 ```
-sample of batch:
+sample of batch (direct move):
 
 # UHF [2,3,A][0-9][0-9].[0-9][0,25,50,75] 225.000 to 399.975 -> (3.3)
 SW;set UHF frequency        
@@ -68,11 +69,21 @@ DU;0:UHF_POINT1MHZ_SEL:3.3:3.1:0-9
 DU;0:UHF_POINT25_SEL:3.3:4.2:00,25,50,75	
 SX;end
 
+3.3 is the format of rotator
+0.1 is car at position 0, length = 1 car (2 or 3 or A) 
+1.1 is car at position 1, length = 1 car (0 to 9)
+4.2 is car at position 4, length = 2 car (00 or 25 or 50 or 75) 
 
-Dw;CDU_SYS:500          equivalent to: (change waiting to 500ms)
-      T0;300!DX;CDU_SYS 1!T0;500!DX;CDU_SYS 0 
-DW;CDU_:500:SYS:LSK_3R  equivalent to: (category CDU_ and waiting to 500ms)
-      T0;300!DX;CDU_SYS 1!T0;500!DX;CDU_SYS 0!T0;500!CDU_LSK_3R 1!T0;500!CDU_LSK_3R 0
+sample of batch (DEC/INC move):
+
+# VHF_AM [3-15][0-9].[0-9][0,25,50,75] 116.000 to 151.975 -> (2.3)
+SW;set VHF_AM frequency        
+C0!KD;78:79!KK1!KH;100!KU;79:78	# wait Enter up LeftShift = 78 LeftWindowsKey = 79
+DR;4494,15,0:VHFAM_FREQ1:3.3:0.2:3-15
+DR;4494,240,4:VHFAM_FREQ2:3.3:2.1:0-9
+DR;4494,3840,8:VHFAM_FREQ3:3.3:3.1:0-9
+DR;4494,28672,12:VHFAM_FREQ4:3.3:4.2:0,25,50,75
+SX;end
 ```
-* SX       // SX;text   => equal to SW;text!SE
-* SS       //wait said(text)
+* DF             // to do
+* DO             // to do
