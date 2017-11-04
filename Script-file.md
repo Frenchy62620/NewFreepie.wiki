@@ -38,8 +38,10 @@ The syntax is  command;param, param,..., if more commands on a line, ! is the se
                 7 Sliders[1]
 ```
 **For DCS plugin, the principal command is D, secondary X, W, F, R, O**
-* DO       //Say hello -> SY;hello
-* SW       //wait speaking off before speech.say  SY;hello!SW;hello again
+* DX       
+Syntax:
+DX;command          send command to DCS
+* DW       //wait speaking off before speech.say  SY;hello!SW;hello again
 * SE       //wait speaking false         SY;hello!SE!SY;hello again
 * SX       // SX;text   => equal to SW;text!SE
 * SS       //wait said(text)
