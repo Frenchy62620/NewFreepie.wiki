@@ -37,7 +37,7 @@ The syntax is  command;param, param,..., if more commands on a line, ! is the se
                 6 Sliders[0]
                 7 Sliders[1]
 ```
-**For DCS plugin, the principal command is D, secondary X, W, F, R, O**
+**For DCS plugin, the principal command is D, secondary X, W, F, R, O**<br>
 You have to be connected with DCS via DCS-BIOS 
 * DX             // send only onecommand to DCS  
 Syntax:
