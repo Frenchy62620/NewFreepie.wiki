@@ -56,14 +56,19 @@ DW;CDU_:500:SYS:LSK_3R  equivalent to: (category CDU_ and waiting to 500ms)
 * DR             // play with rotator (2 types: DEC/INC move and direct move)
 Syntax: 2 types
 ```
-SW;Réglage fréquence UHF        # [2,3,A][0-9][0-9].[0-9][0,25,50,75] 225.000 to 399.975
+sample of batch:
+
+# UHF [2,3,A][0-9][0-9].[0-9][0,25,50,75] 225.000 to 399.975 -> (3.3)
+SW;set UHF frequency        
 C0!KD;78:79!KK5!KH;100!KU;79:78	# wait Enter up LeftShift = 78 LeftWindowsKey = 79
 DU;0:UHF_100MHZ_SEL:3.3:0.1:2,3,A
 DU;0:UHF_10MHZ_SEL:3.3:1.1:0-9
 DU;0:UHF_1MHZ_SEL:3.3:2.1:0-9
 DU;0:UHF_POINT1MHZ_SEL:3.3:3.1:0-9
 DU;0:UHF_POINT25_SEL:3.3:4.2:00,25,50,75	
-SX;Réglage terminé
+SX;end
+
+
 Dw;CDU_SYS:500          equivalent to: (change waiting to 500ms)
       T0;300!DX;CDU_SYS 1!T0;500!DX;CDU_SYS 0 
 DW;CDU_:500:SYS:LSK_3R  equivalent to: (category CDU_ and waiting to 500ms)
