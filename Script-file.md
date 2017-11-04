@@ -38,9 +38,9 @@ The syntax is  command;param, param,..., if more commands on a line, ! is the se
                 7 Sliders[1]
 ```
 **For DCS plugin, the principal command is D, secondary X, W, F, R, O**
-* DX       
+* DX             send only onecommand to DCS    
 Syntax:<br>
-DX;command          send command to DCS
+DX;CDU_SYS 1
 * DW       //wait speaking off before speech.say  SY;hello!SW;hello again
 Syntax: 3 types 
 ```
