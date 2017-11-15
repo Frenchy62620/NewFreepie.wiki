@@ -1,4 +1,4 @@
-TO REWRITE because the new syntax is easier to understand....
+# **TO REWRITE because the new syntax is easier to understand....**
 
 The new version of Freepie gives the possibility to write script in file and then execute it in mode differed.
 Its very interesting, for example, to create statup sequence for any plane..., or init file to put some settings..
