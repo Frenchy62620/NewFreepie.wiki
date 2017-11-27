@@ -12,22 +12,26 @@ S said:"texttosay" [reco:% de reco asked] [lbl:*etiq]
 
 <+idle> means the beginning of speaking when the speaker is available (no previous speaking)<br>
 <+end> means no possibility to interrupt the speaking, it waits the end of speaking before going to next action<br> 
-<reco:> means the % of recognition, if not precised, the default value is 90<br>
-<lbl;> is udes only with <said:>. Wait said is true, if <lbl:> is precised, go to next etiq else go to next action, no space in the label etiq and always begins with an <*><br>
+<<reco:>> means the % of recognition, if not precised, the default value is 90<br>
+<lbl:> is used only with <said:>. Wait said is true, if <lbl:> is precised, go to next etiq else go to next action, no space in the label etiq, a label always begins with an <*> and begins on new line<br>
 
 * S say:hello       //say hello even already speaking
 * S say:hello!S say:"your welcome" +idle       //say "your welcome" but wait end of speaking of previous word (+idle)
 * S say:hello +end!S say:"your welcome"        //same things than previous (+end wait the end of word before next cmd)
 * S say:hello!S say:"your welcome" +idle +end  //you could mix both
-* SS       //wait said(text)
+* S said:"hello Terry" lbl:*terry_yop          //wait said true and goes to label *terry_yop
 
-**For beep plugin, the principal command is B**
-* B0       //beep with a frequency 4000hz  -> B0;4000   (duration is always 300ms)
+**For beep plugin, the principal command is B (bip!)**
+
+Bfrequency[.duration],   the default value for duration is 300ms
+
+* B1000       //beep with a frequency 1000hz, duration 300ms
+* B300,1000   //beep with a frequency 300hz, duration 1000ms or 1sec
 
 **For Wait plugin, the principal command is T  (tempo)**
-* T0       //wait 10s before beep action -> T0;10000!B0;1000
+* T10000!B1000       //wait 10s before beep action (time in ms)
 
-**For Mouse plugin, the principal command is M, secondary P, R**
+**For Mouse plugin, the principal command is M**
 * MP //wait the button num 0 is pressed to continue next action (beep)     MP;0!B0;1000
 * MR //wait the button num 0 is released to continue next action (beep)    MR;0!B0;1000
 
