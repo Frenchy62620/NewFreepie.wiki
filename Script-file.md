@@ -17,7 +17,7 @@ S said:"texttosay" [reco:% de reco asked] [lbl:*etiq]
 
 * S say:hello       //say hello even already speaking
 * S say:hello!S say:"your welcome" +idle       //say "your welcome" but wait end of speaking of previous word (+idle)
-* S say:hello +end!S say:"your welcome"        //same things than previous (+end wait the end of word before next cmd)
+* S say:hello +end!S say:"your welcome"        //same thing than previous but with +end
 * S say:hello!S say:"your welcome" +idle +end  //you could mix both
 * S said:"hello Terry" lbl:*terry_yop          //wait said true and goes to label *terry_yop
 
@@ -39,14 +39,13 @@ M but:numbutton0[, numbutton1,...] [+act] [+down] [+up] [+pre] [+rel] [lbl:*etiq
 <+act> means action, the fact to down or up the key, no test<br>
 <+down> wait or act the down action<br>
 <+up> wait or act the up action<br>
-<+pre> wait the button pressed (only one button)  <lbl:> could be used<br>
+<+pre> wait the button pressed (only one button)  <lbl:> could be used<br>  pressed = down the first time
 <+rel> wait the button released (only one button) <lbl:> could be used<br>
 
-
-
-
-* MP //wait the button num 0 is pressed to continue next action (beep)     MP;0!B0;1000
-* MR //wait the button num 0 is released to continue next action (beep)    MR;0!B0;1000
+M but:2 +act +down!B300!M but:2 +act +up   // set down button 2 (midle but) then bip and finally set up it
+M but:0 +up!B300         // wait the button 0 down then bip
+M but:2 +pre lbl:*next   // wait the button 2 pressed and go to label *next
+*next!B300
 
 **For Joystick plugin, the principal command is J, secondary P, R, E, X**
 * JPx //wait the button num 28 of joy1 is pressed to continue next action     JP1;28!B0;1000
