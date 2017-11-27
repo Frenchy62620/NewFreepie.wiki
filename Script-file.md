@@ -3,9 +3,14 @@
 The new version of Freepie gives the possibility to write script in file and then execute it in mode differed.
 Its very interesting, for example, to create statup sequence for any plane..., or init file to put some settings..
 
-The syntax is  command cmd0:aaa cmd1:"bbb fg" +param0 +param1 and so on. If more commands on a line, ! is the separator (notice the use of " when space is present)
+The syntax is  command cmd0:aaa cmd1:"bbb fg" +param0 +param1 and so on. 
+If more commands on a line, ! is the separator (notice the use of " when space is necessary)
 
-**For speech plugin, the principal command is S, secondary say:, said:, reco:, +idle, +end**
+**For speech plugin, the principal command is S:
+
+S say:"texttosay" [+idle] [+end]
+S said:"texttosay" [reco:% de reco asked] [lbl:*etiq]
+
 * S say:hello       //say hello even already speaking
 * S say:hello!S say:"your welcome" +idle       //say "your welcome" but wait end of speaking of previous word (+idle)
 * S say:hello +end!S say:"your welcome"        //same things than previous (+end wait the end of word before next cmd)
