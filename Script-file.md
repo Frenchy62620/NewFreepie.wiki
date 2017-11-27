@@ -3,7 +3,7 @@
 The new version of Freepie gives the possibility to write script in file and then execute it in mode differed.
 Its very interesting, for example, to create statup sequence for any plane..., or init file to put some settings..
 
-If more commands on a line, **!** is the separator (notice the use of " when space is necessary)
+If more commands on a line, <**!**> is the separator (notice the use of " when space is necessary)
 
 **For speech plugin, the principal command is S:**
 
