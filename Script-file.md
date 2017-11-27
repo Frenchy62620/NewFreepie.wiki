@@ -95,9 +95,11 @@ Jx but:numbutton0[, numbutton1,...] [axe:0 or 1 ...] [ope:] [lbl:*etiq] [+down] 
                 6 Sliders[0]
                 7 Sliders[1]
 ```
-**For DCS plugin, the principal command is D, secondary X, W, F, R, O**<br>
+**For DCS plugin, the principal command is D**<br>
 You have to be connected with DCS via DCS-BIOS 
-* DX             // send only onecommand to DCS  
+* D cmd:"CDU_SYS 1"             // send only onecommand to DCS
+* D cmd:"CDU_SYS 1,CDU_A 1"     // send more commands to DCS
+
 Syntax:
 ```
 DX;CDU_SYS 1
@@ -105,6 +107,11 @@ DX;CDU_SYS 1
 * DW             // send group of commands (same category) to DCS    
 Syntax: 3 types 
 ```
+D cmd:CDU act:"SYS 1,LSK_3R 1" wat:300 is equal to D cmd:"CDU_SYS 1"!T300!D cmd:"CDU_LSK_3R 1"!T300
+D cmd:CDU_SYS wat:300 +on is equal to D cmd:"CDU_SYS 1"!T300
+D cmd:CDU_SYS +off is equal to D cmd:"CDU_SYS 0"
+D cmd:CDU_SYS wat:300 +on +off is equal to D cmd:"CDU_SYS 1"!T300!D cmd:"CDU_SYS 0"!T300
+
 DW;CDU_SYS              equivalent to: (default waiting is 300ms)
       T0;300!DX;CDU_SYS 1!T0;300!DX;CDU_SYS 0
 Dw;CDU_SYS:500          equivalent to: (change waiting to 500ms)
