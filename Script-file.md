@@ -10,10 +10,10 @@ If more commands on a line, <**!**> is the separator (dont forget to use double 
 S say:"texttosay" [+idle] [+end]<br>
 S said:"texttosay" [reco:% de reco asked] [lbl:*etiq]      
 
-<+idle> means the beginning of speaking when the speaker is available (no previous speaking)
-<+end> means no possibility to interrupt the speaking, it waits the end of speaking before going to next action 
-<reco:> means the % of recognition, if not precised, the default value is 90
-<lbl;> is udes only with <said:>. Wait said is true, if <lbl:> is precised, go to next etiq else go to next action, no space in the label etiq and always begins with an <*>
+<+idle> means the beginning of speaking when the speaker is available (no previous speaking)<br>
+<+end> means no possibility to interrupt the speaking, it waits the end of speaking before going to next action<br> 
+<reco:> means the % of recognition, if not precised, the default value is 90<br>
+<lbl;> is udes only with <said:>. Wait said is true, if <lbl:> is precised, go to next etiq else go to next action, no space in the label etiq and always begins with an <*><br>
 
 * S say:hello       //say hello even already speaking
 * S say:hello!S say:"your welcome" +idle       //say "your welcome" but wait end of speaking of previous word (+idle)
