@@ -8,10 +8,11 @@ If more commands on a line, <**!**> is the separator (dont forget to use double 
 general syntax:
 
 commands: you have to use double quotes if needed<br>
-say:, said: and reco: exckusively for plugin Speech<br> 
-            reco: indicates the percentage of speech recognition asked, default value is 90<br>
-ope: is used to define an operand see below in text
-cmd: act: general commands exclusively for plugin dcs
+<<say:>>, <<said:>> and <<reco:>> exclusively with plugin Speech<br> 
+```<reco:> indicates the percentage of speech recognition asked, default value is 90```<br>
+ope: is used to define an operand see below in text<br>
+cmd: act: exclusively with plugin dcs<br>
+lbl: could be used for each test, if test is true go to *label<br>
 
 flags:<br>
 +idle checks the speaker is not busy, +idle avoid to interrupt the speaker <br>
@@ -27,14 +28,10 @@ flags:<br>
 
 **For speech plugin, the principal command is S:**
 
+S said:"texttosay" [reco:% de reco asked] [lbl:*etiq]<br>
 S say:"texttosay" [+idle] [+end]<br>
-S said:"texttosay" [reco:% de reco asked] [lbl:*etiq]      
 
-<+idle> means the beginning of speaking when the speaker is available (no previous speaking)<br>
-<+end> means no possibility to interrupt the speaking, it waits the end of speaking before going to next action<br> 
-<<reco:>> means the % of recognition, if not precised, the default value is 90<br>
-<lbl:> is used only with <said:>. Wait said is true, if <lbl:> is precised, go to next etiq else go to next action, no space in the label etiq, a label always begins with an <*> and begins on new line<br>
-
+examples:  <br>    
 * S say:hello       //say hello even already speaking
 * S say:hello!S say:"your welcome" +idle       //say "your welcome" but wait end of speaking of previous word (+idle)
 * S say:hello +end!S say:"your welcome"        //same thing than previous but with +end
@@ -148,3 +145,7 @@ SX;end
 ```
 * DF             // to do
 * DO             // to do
+
+***
+
+***
