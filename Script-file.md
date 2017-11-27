@@ -26,7 +26,7 @@ S said:"texttosay" [reco:% de reco asked] [lbl:*etiq]
 Bfrequency[.duration],   the default value for duration is 300ms
 
 * B1000       //beep with a frequency 1000hz, duration 300ms
-* B300,1000   //beep with a frequency 300hz, duration 1000ms or 1sec
+* B300.1000   //beep with a frequency 300hz, duration 1000ms or 1sec
 
 **For Wait plugin, the principal command is T  (tempo)**
 * T10000!B1000       //wait 10s before beep action (time in ms)
@@ -34,6 +34,17 @@ Bfrequency[.duration],   the default value for duration is 300ms
 **For Mouse plugin, the principal command is M**
 
 M but:numbutton0[, numbutton1,...] [+act] [+down] [+up] [+pre] [+rel] [lbl:*etiq]
+
+<but:> one or more buttons of mouse to test or to down or up<br>
+<+act> means action, the fact to down or up the key, no test<br>
+<+down> wait or act the down action<br>
+<+up> wait or act the up action<br>
+<+pre> wait the button pressed (only one button)  lbl: could be used<br>
+<+rel> wait the button released (only one button) lbl: could be used<br>
+
+
+
+
 * MP //wait the button num 0 is pressed to continue next action (beep)     MP;0!B0;1000
 * MR //wait the button num 0 is released to continue next action (beep)    MR;0!B0;1000
 
