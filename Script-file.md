@@ -3,12 +3,17 @@
 The new version of Freepie gives the possibility to write script in file and then execute it in mode differed.
 Its very interesting, for example, to create statup sequence for any plane..., or init file to put some settings..
 
-If more commands on a line, <**!**> is the separator (notice the use of " when space is necessary)
+If more commands on a line, <**!**> is the separator (dont forget to use double quotes when space is necessary)
 
 **For speech plugin, the principal command is S:**
 
 S say:"texttosay" [+idle] [+end]<br>
-S said:"texttosay" [reco:% de reco asked] [lbl:*etiq]
+S said:"texttosay" [reco:% de reco asked] [lbl:*etiq]      
+
+<+idle> means the beginning of speaking when the speaker is available (no previous speaking)
+<+end> means no possibility to interrupt the speaking, it waits the end of speaking before going to next action 
+<reco:> means the % of recognition, if not precised, the default value is 90
+<lbl;> is udes only with <said:>. Wait said is true, if <lbl:> is precised, go to next etiq else go to next action, no space in the label etiq and always begins with an <*>
 
 * S say:hello       //say hello even already speaking
 * S say:hello!S say:"your welcome" +idle       //say "your welcome" but wait end of speaking of previous word (+idle)
