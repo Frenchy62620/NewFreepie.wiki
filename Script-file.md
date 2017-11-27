@@ -32,6 +32,8 @@ Bfrequency[.duration],   the default value for duration is 300ms
 * T10000!B1000       //wait 10s before beep action (time in ms)
 
 **For Mouse plugin, the principal command is M**
+
+M but:numbutton0[, numbutton1,...] [+act] [+down] [+up] [+pre] [+rel] [lbl:*etiq]
 * MP //wait the button num 0 is pressed to continue next action (beep)     MP;0!B0;1000
 * MR //wait the button num 0 is released to continue next action (beep)    MR;0!B0;1000
 
