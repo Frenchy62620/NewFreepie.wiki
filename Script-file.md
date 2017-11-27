@@ -39,8 +39,8 @@ M but:numbutton0[, numbutton1,...] [+act] [+down] [+up] [+pre] [+rel] [lbl:*etiq
 <+act> means action, the fact to down or up the key, no test<br>
 <+down> wait or act the down action<br>
 <+up> wait or act the up action<br>
-<+pre> wait the button pressed (only one button)  lbl: could be used<br>
-<+rel> wait the button released (only one button) lbl: could be used<br>
+<+pre> wait the button pressed (only one button)  <lbl:> could be used<br>
+<+rel> wait the button released (only one button) <lbl:> could be used<br>
 
 
 
