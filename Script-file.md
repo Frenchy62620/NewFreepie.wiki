@@ -3,7 +3,8 @@
 The new version of Freepie gives the possibility to write script in file and then execute it in mode differed.
 Its very interesting, for example, to create statup sequence for any plane..., or init file to put some settings..
 
-If more commands on a line, <**!**> is the separator (dont forget to use double quotes when space is necessary)
+If more commands on a line, <**!**> is the separator (dont forget to use double quotes when space is necessary
+
 
 **For speech plugin, the principal command is S:**
 
@@ -33,21 +34,33 @@ Bfrequency[.duration],   the default value for duration is 300ms
 
 **For Mouse plugin, the principal command is M**
 
-M but:numbutton0[, numbutton1,...] [+act] [+down] [+up] [+pre] [+rel] [lbl:*etiq]
+M but:numbutton0[, numbutton1,...] [+act] [+down] [+up] [+press] [+rel] [lbl:*etiq]
 
-<but:> one or more buttons of mouse to test or to down or up<br>
+<but:> one or more buttons of mouse to test and wait the right position or to set down / up<br>
 <+act> means action, the fact to down or up the key, no test<br>
 <+down> wait or act the down action<br>
 <+up> wait or act the up action<br>
-<+pre> wait the button pressed (only one button)  <lbl:> could be used<br>  pressed = down the first time
-<+rel> wait the button released (only one button) <lbl:> could be used<br>
+<+press> wait the button pressed (only one button)  <lbl:> could be used else next action<br>
+<+rel> wait the button released (only one button) <lbl:> could be used else next action<br>
 
 M but:2 +act +down!B300!M but:2 +act +up   // set down button 2 (midle but) then bip and finally set up it
 M but:0 +up!B300         // wait the button 0 down then bip
-M but:2 +pre lbl:*next   // wait the button 2 pressed and go to label *next
+M but:2 +press lbl:*next   // wait the button 2 pressed and go to label *next
 *next!B300
 
-**For Joystick plugin, the principal command is J, secondary P, R, E, X**
+**For Joystick plugin, the principal command is Jx, where x is ID_SCRIPT of joystick**
+
+Jx but:numbutton0[, numbutton1,...] [axe:0 or 1 ...] [ope:] [lbl:*etiq] [+down] [+up] [+press] [+rel] [clik1] [clik2]
+
+<but:> one or more buttons of joystick to test and wait the right position<br>
+<axe:> value of axis always used with [ope:], see below 
+<+down> wait the down action<br>
+<+up> wait the up action<br>
+<+press> wait the button pressed (only one button)  <lbl:> could be used else next action<br>
+<+rel> wait the button released (only one button) <lbl:> could be used else next action<br>
+
+<but:> and <axe:> are mutually exclusive
+
 * JPx //wait the button num 28 of joy1 is pressed to continue next action     JP1;28!B0;1000
 * JRx //wait the button num 28 of joy1 is released to continue next action    JR1;28!B0;1000
 * JXx //wait the value of {axis 1 of joy 1} >= 5000 and continue (beep)   JX1;1:>=:5000!B0;1000<br>
