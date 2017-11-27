@@ -7,7 +7,8 @@ If more commands on a line, <**!**> is the separator (dont forget to use double 
 
 general syntax:
 
-commands: you have to use double quotes if needed<br>
+commands:<br>
+you have to use double quotes if needed<br>
 <<say:>>, <<said:>> and <<reco:>> exclusively with plugin Speech<br> 
 ```<reco:> indicates the percentage of speech recognition asked, default value is 90```<br>
 ope: is used to define an operand see below in text<br>
