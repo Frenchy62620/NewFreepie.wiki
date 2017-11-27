@@ -5,6 +5,25 @@ Its very interesting, for example, to create statup sequence for any plane..., o
 
 If more commands on a line, <**!**> is the separator (dont forget to use double quotes when space is necessary
 
+general syntax:
+
+commands: you have to use double quotes if needed<br>
+say:, said: and reco: exckusively for plugin Speech<br> 
+            reco: indicates the percentage of speech recognition asked, default value is 90<br>
+ope: is used to define an operand see below in text
+cmd: act: general commands exclusively for plugin dcs
+
+flags:<br>
++idle checks the speaker is not busy, +idle avoid to interrupt the speaker <br>
++down means push for all types of buttons (josytick, mouse..) or for key<br>
++up is the opposite to +down<br>
++press means pressed, in fact the first time the key or button is down<br>
++rel is the opposite to +press, the first time the key or button is up<br>
++act means the action to do, down or/and up for plugin Vjoy, Keyboard, mouse<br>
++clik1 and clik2 are used to indicate single or double click for button or key<br>
++on and +off are used eclusively with DCS plugin (on/off dcs commands)
+
+
 
 **For speech plugin, the principal command is S:**
 
