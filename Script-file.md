@@ -52,7 +52,7 @@ Bfrequency[.duration],   the default value for duration is 300ms
 
 **For Mouse plugin, the principal command is M**
 
-M but:numbutton0[, numbutton1,...] [+act] [+down] [+up] [+press] [+rel] [lbl:*etiq]
+M but:numbutton0[, numbutton1,...] [+act] [+down] [+up] [+press] [+rel]
 
 <but:> one or more buttons of mouse to test and wait the right position or to set down / up<br>
 <+act> means action, the fact to down or up the key, no test<br>
@@ -108,16 +108,14 @@ Syntax: 3 types
 ```
 D cmd:CDU act:"SYS 1,LSK_3R 1" wat:300 
      is equal to D cmd:"CDU_SYS 1"!T300!D cmd:"CDU_LSK_3R 1"!T300
-D cmd:CDU_SYS wat:300 +on is equal to D cmd:"CDU_SYS 1"!T300
-D cmd:CDU_SYS +off is equal to D cmd:"CDU_SYS 0"
-D cmd:CDU_SYS wat:300 +on +off is equal to D cmd:"CDU_SYS 1"!T300!D cmd:"CDU_SYS 0"!T300
+D cmd:CDU_SYS wat:300 +on 
+     is equal to D cmd:"CDU_SYS 1"!T300
+D cmd:CDU_SYS +off 
+     is equal to D cmd:"CDU_SYS 0"
+D cmd:CDU_SYS wat:300 +on +off 
+     is equal to D cmd:"CDU_SYS 1"!T300!D cmd:"CDU_SYS 0"!T300
 
-DW;CDU_SYS              equivalent to: (default waiting is 300ms)
-      T0;300!DX;CDU_SYS 1!T0;300!DX;CDU_SYS 0
-Dw;CDU_SYS:500          equivalent to: (change waiting to 500ms)
-      T0;300!DX;CDU_SYS 1!T0;500!DX;CDU_SYS 0 
-DW;CDU_:500:SYS:LSK_3R  equivalent to: (category CDU_ and waiting to 500ms)
-      T0;300!DX;CDU_SYS 1!T0;500!DX;CDU_SYS 0!T0;500!CDU_LSK_3R 1!T0;500!CDU_LSK_3R 0
+
 ```
 * DR             // play with rotator (2 types: DEC/INC move and direct move)
 Syntax: 2 types
