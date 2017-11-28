@@ -8,13 +8,14 @@ If more commands on a line, <**!**> is the separator (dont forget to use double 
 general syntax:
 
 commands:<br>
-you have to use double quotes if needed<br>
+you have to use double quotes if needed (in case of use of space)<br>
 <<say:>>, <<said:>> and <<reco:>> exclusively with plugin Speech<br> 
 ```<reco:> indicates the percentage of speech recognition asked, default value is 90```<br>
 ope: is used to define an operand see below in text<br>
-cmd: act: wat: exclusively with plugin dcs<br>
-```<wat:> indicates the time to wait in ms before each new action see below DCS```<br>
-lbl: could be used for each test, if test is true go to *label<br>
+<<cmd:>>, <<wat:>>, <<lbl:>> exclusively with plugin dcs<br>
+```<wat:> indicates the time to wait in ms before each new action see below DCS
+```<br>
+<<act:>>,  could be used for each test, if test is true go to *label<br>
 
 flags:<br>
 +idle checks the speaker is not busy, +idle avoid to interrupt the speaker <br>
