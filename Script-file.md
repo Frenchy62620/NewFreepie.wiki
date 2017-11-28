@@ -11,22 +11,19 @@ commands:<br>
 you have to use double quotes if needed (in case of use of space)<br>
 <<say:>>, <<said:>> and <<reco:>> exclusively with plugin Speech<br> 
 ```<reco:> indicates the percentage of speech recognition asked, default value is 90```<br>
-<<cmd:>>, <<wat:>>, <<lbl:>> exclusively with plugin dcs<br>
+<<cmd:>>, <<wat:>>, <<act:>>, <<lbl:>> exclusively with plugin dcs<br>
 ```<wat:> indicates the time to wait in ms before each new action see below DCS```<br>
-```<lbl:> indicates the name of label, used with dcs and special function G (goto)```<br>
-<<act:>> could be used with plugin vjoy, mouse, keyboard and dcs<br>
 ```<act:> means factorisation or groups of commands with plugin dcs see examples!!```<br>
-```<act:> means action with other plugins (the fact to push down/up button or key)```<br>
+```<lbl:> indicates the name of label, used with dcs and special function G (goto)```<br>
+ could be used with plugin vjoy, mouse, keyboard and dcs<br>
 <<ope:>> is used to define an operand with plugin joystick and dcs, see list below in text<br>
 
 flags:<br>
 +idle checks the speaker is not busy, +idle avoid to interrupt the speaker <br>
-+down means push for all types of buttons (josytick, mouse..) or for key<br>
++down means push down for all types of buttons (joystick, mouse..) or for key<br>
 +up is the opposite to +down<br>
-+press means pressed, in fact the first time the key or button is down<br>
-+rel is the opposite to +press, the first time the key or button is up<br>
-+act means the action to do, down or/and up for plugin Vjoy, Keyboard, mouse<br>
-+clik1 and clik2 are used to indicate single or double click for button or key<br>
++rel indicates the first time the key or button is push up<br>
++act means the action to do, (the fact to push down/up button or key) with plugin Vjoy, Keyboard, mouse<br>
 +on and +off are used eclusively with DCS plugin (on/off dcs commands)
 
 
