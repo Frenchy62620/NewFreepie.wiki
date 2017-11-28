@@ -13,6 +13,7 @@ you have to use double quotes if needed (in case of use of space)<br>
 ```<reco:> indicates the percentage of speech recognition asked, default value is 90```<br>
 <<cmd:>>, <<wat:>>, <<lbl:>> exclusively with plugin dcs<br>
 ```<wat:> indicates the time to wait in ms before each new action see below DCS```<br>
+```<lbl:> indicates the name of label, used with dcs and special function G (goto)```<br>
 <<act:>> could be used with plugin vjoy, mouse, keyboard and dcs<br>
 ```<act:> means factorisation or groups of commands with plugin dcs see examples!!```<br>
 ```<act:> means action with other plugins (the fact to push down/up button or key)```<br>
