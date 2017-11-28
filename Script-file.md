@@ -106,7 +106,8 @@ DX;CDU_SYS 1
 * DW             // send group of commands (same category) to DCS    
 Syntax: 3 types 
 ```
-D cmd:CDU act:"SYS 1,LSK_3R 1" wat:300 is equal to D cmd:"CDU_SYS 1"!T300!D cmd:"CDU_LSK_3R 1"!T300
+D cmd:CDU act:"SYS 1,LSK_3R 1" wat:300 
+     is equal to D cmd:"CDU_SYS 1"!T300!D cmd:"CDU_LSK_3R 1"!T300
 D cmd:CDU_SYS wat:300 +on is equal to D cmd:"CDU_SYS 1"!T300
 D cmd:CDU_SYS +off is equal to D cmd:"CDU_SYS 0"
 D cmd:CDU_SYS wat:300 +on +off is equal to D cmd:"CDU_SYS 1"!T300!D cmd:"CDU_SYS 0"!T300
