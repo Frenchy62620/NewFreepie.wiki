@@ -15,7 +15,7 @@ you have to use double quotes if needed (in case of use of space)<br>
 ```<wat:> indicates the time to wait in ms before each new action see below DCS```<br>
 <<act:>> could be used with plugin vjoy, mouse, keyboard and dcs<br>
 ```<act:> means factorisation or groups of commands with plugin dcs see examples!!```<br>
-```<act:> indicates the time to wait in ms before each new action see below DCS```<br>
+```<act:> means action with other plugins (the fact to push or unpuh button or key)```<br>
 
 <<ope:>> is used to define an operand see below in text<br>
 
