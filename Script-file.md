@@ -68,7 +68,7 @@ M but:2 +press lbl:*next   // wait the button 2 pressed and go to label *next
 
 **For Joystick plugin, the principal command is Jx, where x is ID_SCRIPT of joystick**
 
-Jx but:numbutton0[, numbutton1,...] [axe:0 or 1 ...] [ope:] [lbl:*etiq] [+down] [+up] [+press] [+rel] [clik1] [clik2]
+Jx but:numbutton0[, numbutton1,...] [axe:0 or 1 ...] [ope:] [+down] [+up] [+press] [+rel] [clik1] [clik2]
 
 <but:> one or more buttons of joystick to test and wait the right position<br>
 <axe:> value of axis always used with [ope:], see below 
@@ -79,10 +79,9 @@ Jx but:numbutton0[, numbutton1,...] [axe:0 or 1 ...] [ope:] [lbl:*etiq] [+down] 
 
 <but:> and <axe:> are mutually exclusive
 
-* JPx //wait the button num 28 of joy1 is pressed to continue next action     JP1;28!B0;1000
-* JRx //wait the button num 28 of joy1 is released to continue next action    JR1;28!B0;1000
-* JXx //wait the value of {axis 1 of joy 1} >= 5000 and continue (beep)   JX1;1:>=:5000!B0;1000<br>
-                      the formulation of command is: JX{ID_SCRIPT}:numAxis:operande:value<br>
+* J0 but:28 +press!B300   //wait the button num 28 of joy0 pressed to continue next action
+* J0 but:0 +rel           //wait the button num 0 of joy0 released to continue next action
+* J0 axe:0   ope:>=,5000  //wait the value of {axis 0 of joy 0} >= 5000 to continue next action
 
 **value of NumAxis:**_________________________________________**value of Operande:**
 ```
