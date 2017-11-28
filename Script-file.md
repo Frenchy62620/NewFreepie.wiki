@@ -16,7 +16,7 @@ you have to use double quotes if needed (in case of use of space)<br>
 <<act:>> could be used with plugin vjoy, mouse, keyboard and dcs<br>
 ```<act:> indicates the time to wait in ms before each new action see below DCS
 <act:> indicates the time to wait in ms before each new action see below DCS
-```<br>
+```
 <<ope:>> is used to define an operand see below in text<br>
 
 flags:<br>
