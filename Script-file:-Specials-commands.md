@@ -19,7 +19,6 @@ T, G, C and L<br><br>
     L FILE:test.txt,BEGIN         Insert commands from File test.txt
     B 300,1000                    only inside Section BEGIN
 
-
     #***** SAMPLE *******FILE  test.txt
     #*******************START_SECTION BEGIN
     S SAY:"we are in section BEGIN" +IDLE +END
@@ -28,7 +27,7 @@ T, G, C and L<br><br>
     S SAY:"communication. ready" +IDLE +END
     #*******************END_SECTION OPEN_RADIOS
 
-    After the command L, the list of commands are:
+    After the command L FILE:test.txt,BEGIN, the list of commands are:
 
     S SAY:"we are in section BEGIN" +IDLE +END
     B 300,1000                    
