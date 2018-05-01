@@ -20,8 +20,10 @@ T, G, C and L<br><br>
     B 300,1000                    only inside Section BEGIN
 
     #***** SAMPLE *******FILE  test.txt
+    B 300,500
     #*******************START_SECTION BEGIN
     S SAY:"we are in section BEGIN" +IDLE +END
+    B 300,300
     #*******************END_SECTION BEGIN
     #*******************START_SECTION OPEN_RADIOS
     S SAY:"communication. ready" +IDLE +END
@@ -30,4 +32,5 @@ T, G, C and L<br><br>
     After the command L FILE:test.txt,BEGIN, the list of commands are:
 
     S SAY:"we are in section BEGIN" +IDLE +END
+    B 300,300
     B 300,1000                    
