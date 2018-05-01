@@ -10,6 +10,5 @@ Its very interesting, for example, to create statup sequence for any plane..., o
 
 If more commands on a line, <**!**> is the separator (dont forget to use double quotes when space is necessary
 
-    //  T <time in ms> ******
-    bool getDown(int button, bool value = true)
-    List<bool> getDown(IList<int> buttons, bool value = true)
+    // **** T <time in ms> ****
+    T 200!B 300,300                wait 200ms before to execute Beep action
