@@ -11,10 +11,10 @@ Some specials commands exist without needed to be linked to a plugin:
     G *1!B 300,300                Goto *1 dont execute the B 300,300,
     *1!B 300,1000                 but execute the B 300,1000
 
-    // **** C [+BUFFER] [LBL:etiqdeb,etiqend] [TXT:"txt1,text2,.."] ****
+    // **** C [+BUFFER] [LBL:*deb,*end] [TXT:"txt1,text2,.."] ****
     C +BUFFER                            Clear Buffer
-    C LBL:*deb,*end                      Remove all commands from *deb to *end
-    C TXT:"text1,text2"                  Put text1;text2 in Buffer       
+    C LBL:*deb0,*end0                    Remove all commands from *deb0 to *end0
+    C TXT:"text1,text 2"                  Put "text1;text 2" in Buffer       
     C LBL:*deb,*end TXT:"text1,text2"    You could mix more actions
 
     // **** L FILE:nameofCommandFile[, nameofSection] ****
