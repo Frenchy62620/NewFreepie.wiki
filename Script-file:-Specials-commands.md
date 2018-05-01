@@ -24,3 +24,8 @@ T, G, C and L<br><br>
     L FILE:A-10C_radio.txt,OPEN_VHF_AM
     S SAY:"communication. ready" +IDLE +END
     #*******************END_SECTION OPEN_RADIOS
+
+    #*******************FILE  test.txt
+    #*******************START_SECTION OPEN_VHF_AM
+    S SAY:"we are in section OPEN_VHF_AM" +IDLE +END
+    #*******************END_SECTION OPEN_VHF_AM
