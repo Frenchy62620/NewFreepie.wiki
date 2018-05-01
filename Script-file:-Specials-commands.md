@@ -6,5 +6,5 @@ T, G, C and L<br><br>
     T 200!B 300,300                wait 200ms before to execute Beep action
 
     // **** G <*etiq> ****
-    G *1!B 300,300                Goto *1 dont execute the Beep 300,300 but the Beep 300,1000
-    *1!B 300,1000
+    G *1!B 300,300                Goto *1 dont execute the Beep 300,300,
+    *1!B 300,1000                 but execute the Beep 300,1000 action
