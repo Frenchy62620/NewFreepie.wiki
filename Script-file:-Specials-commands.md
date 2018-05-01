@@ -8,3 +8,9 @@ T, G, C and L<br><br>
     // **** G <*etiq> ****
     G *1!B 300,300                Goto *1 dont execute the B 300,300,
     *1!B 300,1000                 but execute the B 300,1000
+
+    // **** C [+BUFFER] [LBL:etiqdeb,etiqend] [TXT:"txt1,text2,.."] ****
+    C +BUFFER                            Clear Buffer
+    C LBL:*deb,*end                      Remove all commands from *deb to *end
+    C TXT:"text1,text2"                  Put text1;text2 in Buffer       
+    C LBL:*deb,*end TXT:"text1,text2"    You could mix more actions
