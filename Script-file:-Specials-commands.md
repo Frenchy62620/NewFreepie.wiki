@@ -1,4 +1,4 @@
-Somme specials commands exist without linked to a plugin:
+Some specials commands exist without needed to be linked to a plugin:
 
 T, G, C and L<br><br>
 
