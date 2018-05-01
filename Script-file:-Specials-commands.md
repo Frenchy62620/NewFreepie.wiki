@@ -20,12 +20,15 @@ T, G, C and L<br><br>
     B 300,1000                    only inside Section BEGIN
 
 
+    #***** SAMPLE *******FILE  test.txt
+    #*******************START_SECTION BEGIN
+    S SAY:"we are in section BEGIN" +IDLE +END
+    #*******************END_SECTION BEGIN
     #*******************START_SECTION OPEN_RADIOS
-    L FILE:A-10C_radio.txt,OPEN_VHF_AM
     S SAY:"communication. ready" +IDLE +END
     #*******************END_SECTION OPEN_RADIOS
 
-    #*******************FILE  test.txt
-    #*******************START_SECTION OPEN_VHF_AM
-    S SAY:"we are in section OPEN_VHF_AM" +IDLE +END
-    #*******************END_SECTION OPEN_VHF_AM
+    After the command L, the list of commands are:
+
+    S SAY:"we are in section BEGIN" +IDLE +END
+    B 300,1000                    
