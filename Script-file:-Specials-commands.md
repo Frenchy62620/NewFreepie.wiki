@@ -14,3 +14,13 @@ T, G, C and L<br><br>
     C LBL:*deb,*end                      Remove all commands from *deb to *end
     C TXT:"text1,text2"                  Put text1;text2 in Buffer       
     C LBL:*deb,*end TXT:"text1,text2"    You could mix more actions
+
+    // **** L FILE:nameofCommandFile[, nameofSection] ****
+    L FILE:test.txt,BEGIN         Insert commands from File test.txt
+    B 300,1000                    only inside Section BEGIN
+
+
+    #*******************START_SECTION OPEN_RADIOS
+    L FILE:A-10C_radio.txt,OPEN_VHF_AM
+    S SAY:"communication. ready" +IDLE +END
+    #*******************END_SECTION OPEN_RADIOS
