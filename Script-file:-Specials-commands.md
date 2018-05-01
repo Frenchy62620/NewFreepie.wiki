@@ -2,7 +2,7 @@ Somme specials commands exist without linked to a plugin:
 
 T, G, C and L<br><br>
 T is delay time<br>
-`T time       <time> in milliseconds 
+`T time       <time> in milliseconds<br> 
 T 200 wait 200ms before to go to next action`
 
 `T time`  time is in milliseconds
