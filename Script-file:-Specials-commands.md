@@ -14,7 +14,7 @@ Some specials commands exist without needed to be linked to a plugin:
     // **** C [+BUFFER] [LBL:*deb,*end] [TXT:"txt1,text2,.."] ****
     C +BUFFER                            Clear Buffer
     C LBL:*deb0,*end0                    Remove all commands from *deb0 to *end0
-    C TXT:"text1,text 2"                  Put "text1;text 2" in Buffer       
+    C TXT:"text1,text 2"                 Put "text1;text 2" in Buffer       
     C LBL:*deb,*end TXT:"text1,text2"    You could mix more actions
 
     // **** L FILE:nameofCommandFile[, nameofSection] ****
