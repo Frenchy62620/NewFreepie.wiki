@@ -1,7 +1,7 @@
-        Unknown 										= 0
-        Escape 											= 1
-        D1 													= 2
-        D2 													= 3
+        Unknown 					= 0
+        Escape 						= 1
+        D1 					        = 2
+        D2 						= 3
         D3 													= 4
         D4 													= 5
         D5 													= 6
