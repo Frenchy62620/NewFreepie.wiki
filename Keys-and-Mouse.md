@@ -1,7 +1,7 @@
                        KEYS                               MOUSE
 
         Unknown                     = 0        Unknown                     = 0
-        Escape                      = 1        Left 											 = 238
+        Escape                      = 1        Left                        = 238
         D1                          = 2        Right                       = 239
         D2                          = 3        Middle                      = 240
         D3                          = 4        X1                          = 241
