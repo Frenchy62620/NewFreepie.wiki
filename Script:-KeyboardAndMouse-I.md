@@ -1,7 +1,7 @@
 **Linked to KeyboardAndMouse Plugin**
 ***
 
-INPUTS: you could mix name of keys or button with integer value (see Keys page in Wiki)
+INPUTS: you could mix name of keys or button with integer value (see Keys page in Wiki)<br>
 +DOWN pushed
 +UP   released
 
