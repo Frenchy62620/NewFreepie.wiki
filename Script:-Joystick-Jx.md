@@ -1,3 +1,3 @@
-**Linked to Joystick Plugin**
+**Linked to Joystick Plugin, command: J**
 
 
