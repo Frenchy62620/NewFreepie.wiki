@@ -3,7 +3,8 @@
 
 INPUTS: you could mix name of keys or button with integer value (see Keys page in Wiki)<br>
 +DOWN pushed<br>
-+UP   released
++UP   released<br>
+XY: position of mouse pointer (X, Y)
 
     // **** TEST actions ****
     I TEST INPUTS:RightShift,Middle,59 +DOWN      testt Rshift, F1(59), Middle but pushed
