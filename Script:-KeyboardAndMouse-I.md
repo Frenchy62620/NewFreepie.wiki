@@ -6,7 +6,7 @@ INPUTS: you could mix name of keys or button with integer value (see Keys page i
 +UP   released
 
     // **** TEST actions ****
-    I TEST INPUTS:RightShift,Middle,59 +DOWN       wait key Rshift, F1(59) and Middle button pushed
+    I TEST INPUTS:RightShift,Middle,59 +DOWN       wait Rshift, F1(59) and Middle button pushed
     I TEST INPUTS:RightShift,Middle,59 +UP         wait released
     I TEST INPUTS:RightShift,Middle,59 +DOWN +UP   wait pushed then released
     // **** G <*etiq> ****
