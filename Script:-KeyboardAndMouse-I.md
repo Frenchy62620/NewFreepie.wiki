@@ -34,8 +34,12 @@ XY: position of mouse pointer (X, Y)
     I GET INPUTS:RightShift                       set Rshift and A down
     I SET INPUTS:RightShift,A +DOWN +UP           push and release the keys
 
-    I GET INPUTS:RightShift +TOGGLE is same action than:
- 
+    I GET INPUTS:RightShift +TOGGLE      is same action than:
     I SET INPUTS:RightShift +DOWN +UP
-    I SGET INPUTS:RigthShift
+    I SGET                
     I SET INPUTS:RightShift +DOWN +UP
+
+    I GET INPUTS:RightShift              is same action than:
+    I SET INPUTS:RightShift +DOWN
+    I SGET  INPUTS:RightShift
+    I SET INPUTS:RightShift +UP
