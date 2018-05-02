@@ -2,7 +2,7 @@
 ***
 
 INPUTS: you could mix name of keys or button with integer value (see Keys page in Wiki)<br>
-+DOWN pushed
++DOWN pushed<br>
 +UP   released
 
     // **** TEST actions ****
