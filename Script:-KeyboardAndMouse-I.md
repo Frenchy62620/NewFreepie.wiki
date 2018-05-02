@@ -13,3 +13,6 @@ INPUTS: you could mix name of keys or button with integer value (see Keys page i
     I TEST XY:,,0,100                             test 0 < Mouse Y < 100
     I TEST XY:0,100,0,100                         test 0 < Mouse X < 100 and
                                                        0 < Mouse Y < 100
+    Top Left of screen is (x = 0, y = 0)
+
+    
