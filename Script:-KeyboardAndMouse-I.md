@@ -32,16 +32,18 @@ XY: position of mouse pointer (X, Y)
     // **** GET or SGET actions (Keys to Buffer)****
     I GET INPUTS:RightShift +TOGGLE                   Use RightShift like a Toggle
     I GET INPUTS:RightShift
-    I SET INPUTS:RightShift,A CHOICE:1,"text0,text1"  Use the result as a Menu Choice
+    I GET INPUTS:RightShift,A CHOICE:1,"text0,text1"  Use the result as a Menu Choice
           text0 is the text said when 0 is pressed
           text1 is the text said when 1 is pressed
           when numpadEnter is pressed, the program goes to *0 or *1
           syntax CHOICE:max value accepted,"text choice 0, and so on..."
-          The Keys authorized are "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+          The Keys authorized are " ABCDEFGHIJKLMNOPQRSTUVWXYZ"
           from Numpad are "0123456789.-+"
           from Numpad "*" read the value of Buffer
-          the Key "Home" erases the Buffer
-          the Key "Insert" add a separator ";" to the Buffer (for multivalues)         
+          the Key "Home" clears the Buffer
+          the Key "Insert" add a separator ";" to the Buffer (for multivalues)   
+          the Key "Delete" erases the last character of Buffer  
+    
     I GET INPUTS:RightShift +TOGGLE      is same action than:
     I SET INPUTS:RightShift +DOWN +UP
     I SGET                
@@ -49,5 +51,11 @@ XY: position of mouse pointer (X, Y)
 
     I GET INPUTS:RightShift              is same action than:
     I SET INPUTS:RightShift +DOWN
-    I SGET  INPUTS:RightShift
+    I SGET INPUTS:RightShift
     I SET INPUTS:RightShift +UP
+
+    I GET INPUTS:RightShift CHOICE:2,"text0,text1,text2" is same action than:
+    I SET INPUTS:RightShift +DOWN
+    I SGET  INPUTS:RightShift CHOICE:2,"text0,text1,text2"
+    I SET INPUTS:RightShift +UP
+    G {0}
