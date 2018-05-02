@@ -29,10 +29,10 @@ XY: position of mouse pointer (X, Y)
     I SET INPUTS:RightShift,A +DOWN               set Rshift and A down
     I SET INPUTS:RightShift,A +DOWN +UP           push and release the keys
 
-    // **** GET or SGET actions (to Buffer)****
-    I GET INPUTS:RightShift +TOGGLE               set Rshift and A down
-    I GET INPUTS:RightShift                       set Rshift and A down
-    I SET INPUTS:RightShift,A +DOWN +UP           push and release the keys
+    // **** GET or SGET actions (Keys to Buffer)****
+    I GET INPUTS:RightShift +TOGGLE                   Use RightShift like a Toggle
+    I GET INPUTS:RightShift
+    I SET INPUTS:RightShift,A CHOICE:1,"text0,text1"  Use the result as a Menu Choice
 
     I GET INPUTS:RightShift +TOGGLE      is same action than:
     I SET INPUTS:RightShift +DOWN +UP
