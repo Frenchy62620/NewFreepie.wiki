@@ -37,8 +37,11 @@ XY: position of mouse pointer (X, Y)
           text1 is the text said when 1 is pressed
           when numpadEnter is pressed, the program goes to *0 or *1
           syntax CHOICE:max value accepted,"text choice 0, and so on..."
-
-
+          The Keys authorized are "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+          from Numpad are "0123456789.-+"
+          from Numpad "*" read the value of Buffer
+          the Key "Home" erases the Buffer
+          the Key "Insert" add a separator ";" to the Buffer (for multivalues)         
     I GET INPUTS:RightShift +TOGGLE      is same action than:
     I SET INPUTS:RightShift +DOWN +UP
     I SGET                
