@@ -33,6 +33,9 @@ XY: position of mouse pointer (X, Y)
     I GET INPUTS:RightShift +TOGGLE                   Use RightShift like a Toggle
     I GET INPUTS:RightShift
     I SET INPUTS:RightShift,A CHOICE:1,"text0,text1"  Use the result as a Menu Choice
+          text0 is the text said when 0 is pressed
+          text1 is the text said when 1 is pressed
+          when numpadEnter is pressed, the program goes to *0 or *1
 
     I GET INPUTS:RightShift +TOGGLE      is same action than:
     I SET INPUTS:RightShift +DOWN +UP
