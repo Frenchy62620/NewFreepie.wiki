@@ -28,3 +28,11 @@ XY: position of mouse pointer (X, Y)
     // **** SET actions ****
     I SET INPUTS:RightShift,A +DOWN               set Rshift and A down
     I SET INPUTS:RightShift,A +DOWN +UP           push and release the keys
+
+    // **** GET or SGET actions (to Buffer)****
+    I GET INPUTS:RightShift +TOGGLE               set Rshift and A down
+    I GET INPUTS:RightShift                       set Rshift and A down
+    I SET INPUTS:RightShift,A +DOWN +UP           push and release the keys
+
+    I GET INPUTS:RightShift +TOGGLE is same action than 
+    I SET INPUTS:RightShift +DOWN +UP!I SGET INPUTS:RigthShift!I SET INPUTS:RightShift +DOWN +UP
