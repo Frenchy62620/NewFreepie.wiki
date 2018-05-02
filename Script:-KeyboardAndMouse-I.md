@@ -7,7 +7,7 @@ INPUTS: you could mix name of keys or button with integer value (see Keys page i
 XY: position of mouse pointer (X, Y)
 
     // **** TEST actions ****
-    I TEST INPUTS:RightShift,Middle,59 +DOWN      testt Rshift, F1(59), Middle but pushed
+    I TEST INPUTS:RightShift,Middle,59 +DOWN      test Rshift, F1(59), Middle but pushed
     I TEST INPUTS:RightShift,Middle,59 +UP        test released
     I TEST INPUTS:RightShift,Middle,59 +DOWN +UP  test pushed then released
     I TEST XY:0,100                               test 0 < Mouse X < 100
@@ -24,3 +24,7 @@ XY: position of mouse pointer (X, Y)
     I TEST XY:0,100,0,100 INPUTS:X1 +DOWN         Beep action will be performed when
     B 300,300                                     0 < Mouse X and Y < 100 and 
                                                   X1 button is pushed
+
+    // **** SET actions ****
+    I SET INPUTS:RightShift,A +DOWN               set Rshift and A down
+    I SET INPUTS:RightShift,A +DOWN +UP           push and release the keys
