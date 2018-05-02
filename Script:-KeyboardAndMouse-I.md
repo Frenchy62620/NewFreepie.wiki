@@ -36,6 +36,8 @@ XY: position of mouse pointer (X, Y)
           text0 is the text said when 0 is pressed
           text1 is the text said when 1 is pressed
           when numpadEnter is pressed, the program goes to *0 or *1
+          syntax CHOICE:max value accepted,"text choice 0, and so on..."
+
 
     I GET INPUTS:RightShift +TOGGLE      is same action than:
     I SET INPUTS:RightShift +DOWN +UP
