@@ -9,21 +9,21 @@ general syntax:
 
 commands:<br>
 you have to use double quotes if needed (in case of use of space)<br>
-<<say:>>, <<said:>> and <<reco:>> exclusively with plugin Speech<br> 
-```<reco:> indicates the percentage of speech recognition asked, default value is 90```<br>
-<<cmd:>>, <<wat:>>, <<act:>>, <<lbl:>> exclusively with plugin dcs<br>
+<<SAY:>>, <<SAID:>> and <<RECO:>> exclusively with plugin Speech<br> 
+```<RECO:> indicates the percentage of speech recognition asked, default value is 90```<br>
+<<CMD:>>, <<TEMPO:>>, <<act:>>, <<lbl:>> exclusively with plugin dcs<br>
 ```<wat:> indicates the time to wait in ms before each new action see below DCS```<br>
 ```<act:> means factorisation or groups of commands with plugin dcs see examples!!```<br>
 ```<lbl:> indicates the name of label, used with dcs and special function G (goto)```<br>
-<<ope:>> is used to define an operand with plugin joystick and dcs, see list below in text<br>
+<<TEST:>> is used to define an operand with plugin joystick and dcs, see list below in text<br>
 
 flags:<br>
-+idle checks the speaker is not busy, +idle avoid to interrupt the speaker <br>
-+down means push down for all types of buttons (joystick, mouse..) or for key<br>
-+up is the opposite to +down<br>
++IDLE checks the speaker is not busy, +IDLE avoid to interrupt the speaker <br>
++DOWN means push down for all types of buttons (joystick, mouse..) or for key<br>
++UP is the opposite to +down<br>
 +rel indicates the first time the key or button is push up<br>
 +act means the action to do, (the fact to push down/up button or key) with plugin Vjoy, Keyboard, mouse<br>
-+on and +off are used eclusively with DCS plugin (on/off dcs commands)
++ON / +OFF are used eclusively with DCS plugin (on/off dcs commands)
 
 
 
