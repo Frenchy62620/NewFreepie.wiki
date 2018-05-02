@@ -21,4 +21,5 @@ INPUTS: you could mix name of keys or button with integer value (see Keys page i
 
     Sample code:
     I TEST XY:0,100,0,100 INPUTS:X1 +DOWN         Beep action will be performed when
-    B 300,300                                     0 < X and Y < 100 and X1 button is pushed
+    B 300,300                                     0 < Mouse X and Y < 100 and 
+                                                  X1 button is pushed
