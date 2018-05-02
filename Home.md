@@ -15,15 +15,18 @@ Some functions are common to plugin (the most)
 sample of python script
 ```
 # beginning script
-# syntax getHeldDown(objet, nbvalue, value1[, value2,..., value9])   nbvalue: min = 1, max = 9
+# syntax getHeldDown(objet, nbvalue, value1[, value2,..., value9])   
+#                       nbvalue: min = 1, max = 9
 # when objet is true the time is recorded
 # when timelapse is between 0 and value1, the result is 10
 # when timelapse is between value1 and value2, the result is 11
 # ...
 # when timelapse is greater then value9, the result is 19
 # 
-# if you test getHelDown and the state of objet goes to False, you have the same value minus 10
-# you could choose either to test intermediary values ou final value, following your programmation
+# if you test getHelDown and the state of objet goes to False, 
+#          you have the same value minus 10
+# you could choose either to test intermediary values ou final value, 
+#          following your programmation
 #
 if starting:
 	action = False
