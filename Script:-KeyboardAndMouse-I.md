@@ -13,6 +13,8 @@ INPUTS: you could mix name of keys or button with integer value (see Keys page i
     I TEST XY:,,0,100                             test 0 < Mouse Y < 100
     I TEST XY:0,100,0,100                         test 0 < Mouse X < 100 and
                                                        0 < Mouse Y < 100
+    If resolution of screen is x = 1920, y = 1080)
     Top Left of screen is (x = 0, y = 0)
-
-    
+    Top Right of screen is (x = 1920, y = 0)
+    Bottom Left of screen is (x = 0, y = 1080)  
+    Bottom Right of screen is (x = 1920, y = 1080)  
