@@ -1,13 +1,15 @@
-        Unknown                     = 0
-        Escape                      = 1
-        D1                          = 2
-        D2                          = 3
-        D3                          = 4
-        D4                          = 5
-        D5                          = 6
-        D6                          = 7
+                       KEYS                               MOUSE
+========================================================================================
+        Unknown                     = 0        Unknown                     = 0
+        Escape                      = 1        Left 											 = 238
+        D1                          = 2        Right                       = 239
+        D2                          = 3        Middle                      = 240
+        D3                          = 4        X1                          = 241
+        D4                          = 5        X2                          = 242
+        D5                          = 6        WheelFwd                    = 243
+        D6                          = 7        WheelBwd                    = 244
         D7                          = 8
-        D8                          = 9
+        D8                          = 9           
         D9                          = 10
         D0                          = 11
         Minus                       = 12
