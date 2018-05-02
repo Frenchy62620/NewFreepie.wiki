@@ -1,4 +1,4 @@
-**Linked to KeyboardAndMouse Plugin**
+**Linked to KeyboardAndMouse Plugin, command: I**
 ***
 
 INPUTS: you could mix name of keys or button with integer value (see Keys page in Wiki)<br>
