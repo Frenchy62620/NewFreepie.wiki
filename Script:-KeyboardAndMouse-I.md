@@ -6,10 +6,10 @@ INPUTS: you could mix name of keys or button with integer value (see Keys page i
 +UP   released
 
     // **** TEST actions ****
-    I TEST INPUTS:RightShift,Middle,59 +DOWN      wait Rshift, F1(59), Middle but pushed
-    I TEST INPUTS:RightShift,Middle,59 +UP        wait released
-    I TEST INPUTS:RightShift,Middle,59 +DOWN +UP  wait pushed then released
-    I TEST XY:0 COND:  wait pushed then released
-    // **** G <*etiq> ****
-    G *1!B 300,300                Goto *1 dont execute the B 300,300,
-    *1!B 300,1000                 but execute the B 300,1000
+    I TEST INPUTS:RightShift,Middle,59 +DOWN      testt Rshift, F1(59), Middle but pushed
+    I TEST INPUTS:RightShift,Middle,59 +UP        test released
+    I TEST INPUTS:RightShift,Middle,59 +DOWN +UP  test pushed then released
+    I TEST XY:0,100                               test 0 < Mouse X < 100
+    I TEST XY:,,0,100                             test 0 < Mouse Y < 100
+    I TEST XY:0,100,0,100                         test 0 < Mouse X < 100 and
+                                                       0 < Mouse Y < 100
