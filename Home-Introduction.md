@@ -109,13 +109,16 @@ So for each joystick, you have 2 identification numbers, one for python, directl
 
 Inside the python Script, for me, the best formulation is the second:
 ```
-# Sample script using the second formulation
+# Sample script python using the second formulation
 if starting:
 	system.setThreadTiming(TimingTypes.HighresSystemTimer)
 	system.threadExecutionInterval = 30
 	j = joystick["Joystick - HOTAS Warthog"]
 	t = joystick["Throttle - HOTAS Warthog"]
 	s = joystick["USB  ADAPTOR"]
+
+# Launch  script command and test button 0 of Throttle HOTAS (ID_SCRIPT = 1)
+input.sendCommand("J1 BUTTONS:0 +DOWN!B 300,300")
 ```
 Its easier to link variable with the Joystick...
 
