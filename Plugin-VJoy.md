@@ -10,12 +10,12 @@
         int rx
         int ry
         int rz
-        int slider
-        int dial
+        int sl0
+        int sl1
 
         void setAxis(int? x = null, int? y = null, int? z = null,
                                int? rx = null, int? ry = null, int? rz = null,
-                               int? slider = null, int? dial = null)
+                               int? sl0 = null, int? sl1 = null)
 
         bool IsAxisExist(uint axis)
 
