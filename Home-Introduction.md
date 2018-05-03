@@ -73,29 +73,25 @@ when you use joystick(s), a log file (joy.log) is written in folder files_freepi
     <IDENT id="2" Name="Throttle - HOTAS Warthog" />
     <IDENT id="3" Name="USB  ADAPTOR" />
   </Joysticks_Connected>
-  <Joystick_Name ID_SCRIPT="0">vJoy Device</Joystick_Name>
-  <Joystick_Char Buttons="128" Axis="8" POV="4">
-    <AXIS Id="2" MinVal="0" MaxVal="65535">Axe X</AXIS>
-    <AXIS Id="258" MinVal="0" MaxVal="65535">Axe Y</AXIS>
-    <AXIS Id="514" MinVal="0" MaxVal="65535">Axe Z</AXIS>
-    <AXIS Id="770" MinVal="0" MaxVal="65535">Rotation X</AXIS>
-    <AXIS Id="1026" MinVal="0" MaxVal="65535">Rotation Y</AXIS>
-    <AXIS Id="1282" MinVal="0" MaxVal="65535">Rotation Z</AXIS>
-    <AXIS Id="1538" MinVal="0" MaxVal="65535">Curseur</AXIS>
-    <AXIS Id="1794" MinVal="0" MaxVal="65535">Cadran</AXIS>
-  </Joystick_Char>
-  <Joystick_Name ID_SCRIPT="1">Joystick - HOTAS Warthog</Joystick_Name>
+  <Joystick_Name ID_SCRIPT="0">Joystick - HOTAS Warthog</Joystick_Name>
   <Joystick_Char Buttons="19" Axis="2" POV="1">
     <AXIS Id="2" MinVal="0" MaxVal="65535">Axe X</AXIS>
     <AXIS Id="258" MinVal="0" MaxVal="65535">Axe Y</AXIS>
   </Joystick_Char>
-  <Joystick_Name ID_SCRIPT="2">Throttle - HOTAS Warthog</Joystick_Name>
+  <Joystick_Name ID_SCRIPT="1">Throttle - HOTAS Warthog</Joystick_Name>
   <Joystick_Char Buttons="32" Axis="5" POV="1">
     <AXIS Id="2" MinVal="0" MaxVal="65535">Axe X</AXIS>
     <AXIS Id="258" MinVal="0" MaxVal="65535">Axe Y</AXIS>
     <AXIS Id="514" MinVal="0" MaxVal="65535">Curseur</AXIS>
     <AXIS Id="1282" MinVal="0" MaxVal="65535">Rotation Z</AXIS>
     <AXIS Id="1538" MinVal="0" MaxVal="65535">Axe Z</AXIS>
+  </Joystick_Char>
+  <Joystick_Name ID_SCRIPT="2">USB  ADAPTOR</Joystick_Name>
+  <Joystick_Char Buttons="8" Axis="4" POV="1">
+    <AXIS Id="2" MinVal="0" MaxVal="65535">Axe X</AXIS>
+    <AXIS Id="258" MinVal="0" MaxVal="65535">Axe Y</AXIS>
+    <AXIS Id="514" MinVal="0" MaxVal="65535">Curseur</AXIS>
+    <AXIS Id="1282" MinVal="0" MaxVal="65535">Rotation Z</AXIS>
   </Joystick_Char>
 </Devices>
 ```
