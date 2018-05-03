@@ -2,8 +2,8 @@
 ***
 
 BUTTONS: List of buttons with ',' as separator<br>
-+DOWN pushed<br>
-+UP   released<br>
++DOWN test if buttons are down<br>
++UP   test if buttons are up<br>
 TEST: condition to test Axe of stick<br>
 AXE:  the id of Axe to test (see: [Joy.log file](https://github.com/Frenchy62620/NewFreepie/wiki#joylog))
 
