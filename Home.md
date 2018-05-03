@@ -61,7 +61,7 @@ if var.getRepeat(a, 1000):
 # end script
 ```
 
-
+<a name="joylog">
 when you use joystick(s), a log file (joy.log) is written in folder files_freepie/joysticks
 
 ```xml
