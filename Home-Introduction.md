@@ -103,7 +103,7 @@ so you could see name of joy, number of pov, number of buttons,
 number and name of Axis and for each Axis id, Min and Max value...
 
 to identify a joystick in a python script, you have 3 solutions:
-1) use the formulation joystick[id] -> you have to use the id from xml file joy.log
+1) use the formulation joystick[id] -> you have to use the id from xml file joy.log<br>
       (see Joysticks_Connected)
 2) use the formulation with the name of joy joystick["T.16000M"] or joystick["T.16000M", 0] and joystick["T.16000M", 1], if you have same name for more joysticks
 3) inside batch file you could use the command 'JXidscript;param0, param1...'
