@@ -33,18 +33,18 @@ if starting:
         menu = -1
         bip = -1
 if action:
-	if keyboard.getHeldDown(Key.E, 1, 4000) == 11:
-		keyboard.setKey(Key.E, False)
-		keyboard.getHeldDownStop(Key.E)
+	if input.getHeldDown(Key.E, 1, 4000) == 11:
+		input.set(Key.E, False)
+		input.getHeldDownStop(Key.E)
 		action = False
 else:
 	if speech.said("other"):
-		keyboard.setPressed(Key.E)
+		input.setPressed(Key.E)
 	if speech.said("action"):
 		action = True
-		keyboard.setKey(Key.E, True)
+		input.set(Key.E, True)
 
-z = keyboard.getHeldDown(Key.C, 2, 2000)
+z = input.getHeldDown(Key.C, 2, 2000)
 if z > 10 and bip <> z:
 	bip = z
 	beep.play(300, 300)
@@ -54,7 +54,7 @@ if 0 <= z <= 2:
 diagnostics.watch(menu)
 
 #test repeat, when V is down, beep every sec
-a = keyboard.getDown(Key.V)
+a = input.getDown(Key.V)
 
 if var.getRepeat(a, 1000):
 	beep.play(300, 300)
