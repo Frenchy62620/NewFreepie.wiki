@@ -1,31 +1,31 @@
-       // *************** Pressed **************************************************************
+       // *************** Pressed ***************************************************
         bool getPressed(bool value)
         bool getPressedBip(bool value, int frequency, int duration)
 
-        // *************** Released **************************************************************
+        // *************** Released *************************************************
         bool getReleasedBip(bool value, int frequency, int duration)
         bool getReleased(bool value)
         List<bool> getStates(bool value, int state /* 1 down 2 Pressed, 4 Released */)
 
-        // *************** single or double Clicked **************************************************        
+        // *************** single or double Clicked *********************************
         bool getClicked(bool value, bool doubleclick)
         bool getClickedBip(bool value, bool doubleclick, int frequency, int duration)
 
-        // *************** heldDown **************************************************************
+        // *************** heldDown *************************************************
         bool getHeldDown(bool value, int nbvalue, int duration)
         void getHeldDownStop(bool value, int nbvalue, int duration)
-        // *************** repeat **************************************************************
+        // *************** repeat ***************************************************
         bool getRepeat(bool value, int duration)
 
         void wait(int time)
 
-        // *************** change value duration sglClick ****************************************
+        // *************** change value duration sglClick ***************************
         int lapseSingleClick
 
         // *************** call command file ****************************************
         void sendCommand(string command, string section = "", int priority = 0)
 
-        // *************** send command to python script ********************************
+        // *************** send command to python script ****************************
         bool existCommand()
         string Cmd
 
