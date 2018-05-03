@@ -67,10 +67,11 @@ when you use joystick(s), a log file (joy.log) is written in folder files_freepi
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <Devices>
-  <Joysticks_Connected NBR="3">
+  <Joysticks_Connected NBR="4">
     <IDENT id="0" Name="vJoy Device" />
     <IDENT id="1" Name="Joystick - HOTAS Warthog" />
     <IDENT id="2" Name="Throttle - HOTAS Warthog" />
+    <IDENT id="3" Name="USB  ADAPTOR" />
   </Joysticks_Connected>
   <Joystick_Name ID_SCRIPT="0">vJoy Device</Joystick_Name>
   <Joystick_Char Buttons="128" Axis="8" POV="4">
@@ -95,11 +96,6 @@ when you use joystick(s), a log file (joy.log) is written in folder files_freepi
     <AXIS Id="514" MinVal="0" MaxVal="65535">Curseur</AXIS>
     <AXIS Id="1282" MinVal="0" MaxVal="65535">Rotation Z</AXIS>
     <AXIS Id="1538" MinVal="0" MaxVal="65535">Axe Z</AXIS>
-  </Joystick_Char>
-  <Joystick_Name ID_SCRIPT="3">Joystick - HOTAS Warthog</Joystick_Name>
-  <Joystick_Char Buttons="19" Axis="2" POV="1">
-    <AXIS Id="2" MinVal="0" MaxVal="65535">Axe X</AXIS>
-    <AXIS Id="258" MinVal="0" MaxVal="65535">Axe Y</AXIS>
   </Joystick_Char>
 </Devices>
 ```
