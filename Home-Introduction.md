@@ -113,12 +113,15 @@ So for each joystick, you have 2 identification numbers, one for python, directl
 
 Inside the python Script, for me, the best formulation is the second:
 ```
+# Sample script using the second formulation
 if starting:
 	system.setThreadTiming(TimingTypes.HighresSystemTimer)
 	system.threadExecutionInterval = 30
-	j, t = joystick["Joystick - HOTAS Warthog"], joystick["Throttle - HOTAS Warthog"]
+	j = joystick["Joystick - HOTAS Warthog"]
+	t = joystick["Throttle - HOTAS Warthog"]
 	s = joystick["USB  ADAPTOR"]
 ```
+Its easier to link variable with the Joystick...
 
 then you have to deal with the plugin joystick to associate each axis with:
 ```
