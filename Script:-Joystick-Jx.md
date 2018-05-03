@@ -4,7 +4,8 @@
 BUTTONS: List of buttons with ',' as separator<br>
 +DOWN pushed<br>
 +UP   released<br>
-XY: position of mouse pointer (X, Y)
+TEST: condition to test Axe of stick
+AXE:  give the id of Axe to test (see: 
 
     // **** TEST actions ****
     I TEST INPUTS:RightShift,Middle,59 +DOWN      test Rshift, F1(59), Middle but pushed
