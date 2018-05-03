@@ -106,12 +106,21 @@ to identify a joystick in a python script, you have 3 solutions:
 1) use the formulation joystick[id] -> you have to use the id from xml file joy.log<br>
       (see Joysticks_Connected)
 2) use the formulation with the name of joy joystick["T.16000M"] or joystick["T.16000M", 0] and joystick["T.16000M", 1], if you have same name for more joysticks
-3) inside batch file you could use the command 'JXidscript;param0, param1...'
-where idscript is the ID_SCRIPT from log file (there is no reason Id = ID_SCRIPT, that depends how you write your python script and what formulation are you using)
+3) inside batch file you could use the command 'Jx ...'
+where x is the ID_SCRIPT from log file (there is no reason id = ID_SCRIPT, that depends how you write your python script and what formulation you are using)
 
 So for each joystick, you have 2 identification numbers, one for python, directly inside script and another for batch file (see [Script file page](https://github.com/Frenchy62620/NewFreepie/wiki/Script-file:-Syntax#Top)) 
 
-after you have to deal with the plugin joystick to associate each axis with:
+Inside the python Script, for me, the best formulation is the second:
+```
+if starting:
+	system.setThreadTiming(TimingTypes.HighresSystemTimer)
+	system.threadExecutionInterval = 30
+	j, t = joystick["Joystick - HOTAS Warthog"], joystick["Throttle - HOTAS Warthog"]
+	s = joystick["USB  ADAPTOR"]
+```
+
+then you have to deal with the plugin joystick to associate each axis with:
 ```
     int x
     int y
