@@ -10,6 +10,9 @@ Some specials commands exist without needed to be linked to a plugin:
     // **** G <*etiq> ****
     G *1!B 300,300                Goto *1 dont execute the B 300,300,
     *1!B 300,1000                 but execute the B 300,1000
+     ** special commands **
+    G *STOP                       Stop the script, clears all commands
+    G *NEXT                       Go to Next Command
 
     // **** % [+CLR_BUF] [DEL_CMD:*deb,*end] [BUFFER:"text1,text2,.."] ****
     // **** % REPLACE BUFFER:string_to_replace,new_string             ****
