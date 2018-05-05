@@ -17,7 +17,7 @@ Some specials commands exist without needed to be linked to a plugin:
     % DEL_CMD:*deb0,*end0                    Remove all commands from *deb0 to *end0
     % BUFFER:"text1,text 2"                  Add "text1;text 2" in Buffer
     % REPLACE BUFFER:tex,tax                 Replace tex by tax in Buffer (Alone Command)
-    % DEL_CMD:*deb,*end BUFFER:"text1,text2"    You could mix more actions
+    % DEL_CMD:*deb,*end BUFFER:"text1,text2" You could mix more actions
 
     // **** L FILE:nameofCommandFile[, nameofSection] ****
     L FILE:test.txt,BEGIN         Insert commands from File test.txt
