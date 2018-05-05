@@ -11,11 +11,13 @@ Some specials commands exist without needed to be linked to a plugin:
     G *1!B 300,300                Goto *1 dont execute the B 300,300,
     *1!B 300,1000                 but execute the B 300,1000
 
-    // **** C [+BUFFER] [LBL:*deb,*end] [TXT:"txt1,text2,.."] ****
-    C +BUFFER                            Clear Buffer
-    C LBL:*deb0,*end0                    Remove all commands from *deb0 to *end0
-    C TXT:"text1,text 2"                 Put "text1;text 2" in Buffer       
-    C LBL:*deb,*end TXT:"text1,text2"    You could mix more actions
+    // **** % [+CLR_BUF] [DEL_CMD:*deb,*end] [BUFFER:"text1,text2,.."] ****
+    // **** % REPLACE BUFFER:string_to_replace,new_string             ****
+    % +CLR_BUF                               Clear Buffer
+    % DEL_CMD:*deb0,*end0                    Remove all commands from *deb0 to *end0
+    % BUFFER:"text1,text 2"                  Add "text1;text 2" in Buffer
+    % REPLACE BUFFER:tex,tax                 Replace tex by tax in Buffer (Alone Command)
+    % DEL_CMD:*deb,*end BUFFER:"text1,text2"    You could mix more actions
 
     // **** L FILE:nameofCommandFile[, nameofSection] ****
     L FILE:test.txt,BEGIN         Insert commands from File test.txt
