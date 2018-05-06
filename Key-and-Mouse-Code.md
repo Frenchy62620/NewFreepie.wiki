@@ -1,4 +1,4 @@
-                       KEY                                MOUSE
+                       Key                                Mouse
 
         Unknown                     = 0        Unknown                     = 0
         Escape                      = 1        Left                        = 238
